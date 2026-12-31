@@ -47,3 +47,20 @@ Edit `config.yaml` on GitHub (open the file → pencil icon → Commit):
   which only works if the repository is **public**. It contains public job ads only; your
   email password stays in GitHub's private secrets.
 - `data/latest_jobs.csv` holds the latest list; `data/seen.json` remembers what was sent.
+
+## The Lighthouse app (`docs/`)
+
+A phone app for your job hunt, served free by GitHub Pages. It reads the jobs
+this tracker saves to `data/jobs.json` every morning.
+
+- **Home**: today's numbers and your best matches.
+- **Scan**: every job from the tracker, marked **Strong / Maybe / Weak** from
+  your Recommendations (crafts, skills, city, remote, rate).
+- **Board**: jobs you saved, by stage: Saved, Applied, Interview, Offer, Closed.
+- **Letters**: Claude writes a cover letter from the job and your details, with
+  your own Claude API key.
+- **Settings**: Claude key, your name, email and a short CV, backup and restore.
+
+Everything stays on your phone (browser storage). The Claude key is sent only
+to Anthropic, and backups leave it out. To install: open the app link in
+Chrome, then **⋮ → Add to Home screen**.

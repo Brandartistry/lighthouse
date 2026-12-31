@@ -9,6 +9,7 @@ SMTP_HOST (default smtp.gmail.com) and SMTP_PORT (default 465).
 from __future__ import annotations
 
 import html
+import re
 import json
 import os
 import smtplib
@@ -153,6 +154,20 @@ def send_email(subject: str, body_html: str, attachment: Path | None) -> None:
     print(f"Email sent to {to}.")
 
 
+FEED_DESCRIPTION_CHARS = 1500
+
+
+def short_text(value) -> str:
+    """Plain-text start of a job description, for the Lighthouse feed."""
+    if not isinstance(value, str) or not value:
+        return ""
+    text = re.sub(r"<[^>]+>", " ", value)          # HTML from Remotive/Himalayas
+    text = html.unescape(text)
+    text = re.sub(r"[*_#`>]+", "", text)            # markdown from JobSpy
+    text = re.sub(r"\s+", " ", text).strip()
+    return text[:FEED_DESCRIPTION_CHARS]
+
+
 def update_feed(feed: list, new: pd.DataFrame, now: datetime) -> list:
     """Rolling list of the last FEED_DAYS days of new jobs, newest first."""
     today = now.date().isoformat()
@@ -171,6 +186,7 @@ def update_feed(feed: list, new: pd.DataFrame, now: datetime) -> list:
             "url": str(j["job_url"]),
             "posted": "" if pd.isna(j.get("date_posted")) else str(j["date_posted"]),
             "category": str(j.get("search_term", "")),
+            "description": short_text(j.get("description")),
             "found": today,
         })
     cutoff = (now - timedelta(days=FEED_DAYS)).date().isoformat()

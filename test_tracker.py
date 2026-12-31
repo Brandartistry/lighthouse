@@ -116,3 +116,11 @@ def test_remote_board_down_does_not_crash():
 def test_disabled():
     cfg = dict(search_terms=["x"], remotive=dict(enabled=False), himalayas=dict(enabled=False))
     assert remote_boards.remote_board_jobs(cfg, NOW, get=fake_get, pause=0).empty
+
+
+def test_feed_has_plain_short_description():
+    assert tracker.short_text("<p>Build <b>APIs</b> &amp; **ship**</p>\n\n fast") == "Build APIs & ship fast"
+    assert tracker.short_text(None) == "" and len(tracker.short_text("x" * 5000)) == 1500
+    new = pd.DataFrame([dict(site="himalayas", title="Dev", company="A", location="Remote", date_posted=None,
+                             is_remote=True, job_url="https://h/1", search_term="dev", description="<p>Hi</p>")])
+    assert tracker.update_feed([], new, NOW)[0]["description"] == "Hi"

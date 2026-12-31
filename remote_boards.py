@@ -23,7 +23,7 @@ import pandas as pd
 REMOTIVE_URL = "https://remotive.com/api/remote-jobs"
 HIMALAYAS_URL = "https://himalayas.app/jobs/api/search"
 USER_AGENT = "job-tracker/1.0 (personal daily job digest)"
-COLUMNS = ["site", "title", "company", "location", "date_posted", "is_remote", "job_url", "search_term"]
+COLUMNS = ["site", "title", "company", "location", "date_posted", "is_remote", "job_url", "search_term", "description"]
 
 
 def http_get_json(url: str, params: dict | None = None, timeout: int = 60) -> dict:
@@ -67,6 +67,7 @@ def remotive_jobs(cfg: dict, now: datetime, get=http_get_json) -> pd.DataFrame:
             is_remote=True,
             job_url=j.get("url"),
             search_term=category or "remote",
+            description=j.get("description") or "",
         ))
     print(f"remotive: {len(rows)} matching jobs (of {len(data.get('jobs', []))})")
     return pd.DataFrame(rows, columns=COLUMNS)
@@ -112,6 +113,7 @@ def himalayas_jobs(cfg: dict, now: datetime, get=http_get_json, pause: float = 1
                 is_remote=True,
                 job_url=j.get("applicationLink") or j.get("guid"),
                 search_term=term,
+                description=j.get("description") or j.get("excerpt") or "",
             ))
             count += 1
         print(f"himalayas '{term}': {count} jobs")
