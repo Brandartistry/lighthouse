@@ -1,0 +1,2 @@
+python-jobspy>=1.5,<2
+pyyaml>=6

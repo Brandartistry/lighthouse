@@ -1,0 +1,38 @@
+name: Daily job search
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # every day at 06:17 UTC (07:17 in Lagos)
+  workflow_dispatch:        # lets you run it any time from the Actions tab
+
+permissions:
+  contents: write           # to save the list of jobs already emailed
+
+concurrency:
+  group: job-tracker
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Search and email
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python tracker.py
+      - name: Remember jobs already sent
+        run: |
+          git config user.name "job-tracker"
+          git config user.email "job-tracker@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Update seen jobs"
+          git push

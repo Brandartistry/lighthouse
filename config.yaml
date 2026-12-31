@@ -1,0 +1,52 @@
+# What to search for. Edit freely: one job title or keyword per line.
+search_terms:
+  # Tech & software
+  - software engineer
+  - software developer
+  - frontend developer
+  - backend developer
+  - full stack developer
+  - mobile developer
+  - data analyst
+  - data scientist
+  - devops engineer
+  - IT support
+  - product manager
+  - QA tester
+  # Design & creative
+  - graphic designer
+  - UI UX designer
+  - product designer
+  - video editor
+  - motion designer
+  - content creator
+  - copywriter
+
+# "Everywhere": LinkedIn and Google Jobs search worldwide.
+# Indeed needs a country, so it searches each country listed here.
+indeed_countries: [usa, uk, canada, nigeria, germany, australia, india, south africa]
+
+# Sites to search (linkedin, indeed, google, glassdoor, zip_recruiter)
+sites: [linkedin, indeed, google]
+
+# Only jobs posted in the last N hours (24 = since yesterday's email)
+hours_old: 24
+
+# How many results to fetch per search term, per site
+results_per_search: 25
+
+# Leave false for all jobs; true = remote jobs only
+remote_only: false
+
+# Hide jobs whose title contains any of these words (case-insensitive)
+exclude_title_words: [unpaid]
+
+# Remote-job boards with free public APIs (called once a day from GitHub).
+remotive:
+  enabled: true
+  # Keep jobs whose Remotive category contains any of these words
+  categories: [software, design, devops, data, product, qa, writing]
+  days_back: 3        # Remotive shows jobs 24 hours late, so look back a little
+himalayas:
+  enabled: true
+  days_back: 2        # one page of the newest jobs per search term
