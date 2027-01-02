@@ -1,516 +1,621 @@
 site,title,company,location,date_posted,is_remote,job_url,search_term
-indeed,"Full Stack Software Engineer, AWS Data Center Engineering",Amazon.com,"Seattle, WA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=233eab88a590e17f,software engineer
-indeed,Full Stack Java Engineer - Associate,Deutsche Bank,"Cary, NC, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=d157ea71c30dc092,software engineer
-indeed,Platform Engineer III,HCLTech,"Jersey City, NJ, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=dadaa5e174b26a49,software engineer
-indeed,Full-Stack Java React Software Engineer III,JPMorganChase,"Jersey City, NJ, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=27cedb8ba4788b55,software engineer
-indeed,"Forward Deployed Engineer (L5), Forward Deployed Engineering",Amazon Web Services,"East Palo Alto, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=4bc80fa4b1704634,software engineer
-indeed,Junior Full-Stack Software Engineer,FLEXI SOFTWARE,"Atlanta, GA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=4004799bdf8f8793,software engineer
-indeed,Junior Software Developer,"Hilltop Tech, Inc.","Spring, TX, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=cad07ea3cd0f6a5a,software engineer
-indeed,Software Engineer II - Java,MeridianLink,"Remote, USA",2026-12-31,True,https://www.indeed.com/viewjob?jk=9b530bf762d3e978,software engineer
-indeed,"Full Stack Software Engineer, Product Platform",FAM Brands,"Los Angeles, CA, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=f045633a31a97c67,software engineer
-indeed,Workday Software Engineer,Advocate Aurora Health,"Allenton, WI, USA",2026-12-31,True,https://www.indeed.com/viewjob?jk=8823c820b9f3443f,software engineer
-indeed,Data Programmer,XPS Group,"Manchester, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=3348b1a6a7b13b98,software engineer
-indeed,Cloud Platform Engineer,XPS Group,"Reading, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=a7cb67e9113d787a,software engineer
-indeed,Full-Stack Web Developer with Cybersecurity Experience (Remote),Seiralune,"Remote, Canada",2027-01-01,True,https://ca.indeed.com/viewjob?jk=0275be8b79f20b46,software engineer
-indeed,RPA Developer,Alberta Motor Association,"Edmonton, AB, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=a4c1131f0889e1e6,software engineer
-indeed,Program Manager– Palliative and End of Life Programming,Alberta Health Services,"Calgary, AB, Canada",2027-01-01,True,https://ca.indeed.com/viewjob?jk=1f32a0ff7fe0d23f,software engineer
-indeed,CLDRSRC10647 - ServiceNow Developer - Toronto - Canada,Cloud Resourcing,"Toronto, ON, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=8f4925a15133f3ea,software engineer
-indeed,Senior Frontend Developer (React) - ShareGate,Workleap,"Quebec City, QC, Canada",2026-12-31,True,https://ca.indeed.com/viewjob?jk=738dfd53e41484c1,software engineer
-indeed,Senior Frontend Developer (React) - ShareGate,Sharegate,"Quebec City, QC, Canada",2026-12-31,True,https://ca.indeed.com/viewjob?jk=19f893a843fe22a8,software engineer
-indeed,Software Development Manager - ShareGate,Workleap,"Gatineau, QC, Canada",2026-12-31,True,https://ca.indeed.com/viewjob?jk=2a3ac6232654ca4e,software engineer
-indeed,Software Development Manager - ShareGate,Sharegate,"Toronto, ON, Canada",2026-12-31,True,https://ca.indeed.com/viewjob?jk=4e4fccd7f77c0c42,software engineer
-indeed,Founding Software Engineer,The Leadership Channel Institute,"Port Harcourt, RI, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=3a8ddb146029b7fd,software engineer
-indeed,AI-Driven DevOps and automation Engineer,ACCA Careers,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=e7d880361b852722,software engineer
-indeed,Structural Engineer,Careersindesign,"Abuja, FC, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=9bee2802f6d3e055,software engineer
-indeed,Senior Full-Stack Engineer - 3-Months Contract,Sheraton,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=0270bc51a6999572,software engineer
-indeed,Staff AI Engineer,Sproutly,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=3ea6b931be194492,software engineer
-indeed,Junior Data Platform Engineer | Fraud & Integration (m/w/d),Deutsche Kreditbank AG,"Berlin, BE, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=c48040c5b76b03cf,software engineer
-indeed,Development Engineer for Machine Software with LabVIEW Expertise (m/f/x),ZEISS Group,"Oberkochen, BW, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=6794ae8bb2eadb1d,software engineer
-indeed,ACBN Senior Database Manager,General Dynamics Information Technology,"Ramstein-Miesenbach, RP, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=ee3fde0229da2bd9,software engineer
-indeed,Business Developer / FX Sales Associate,Ebury,"Sydney, NSW, Australia",2027-01-01,False,https://au.indeed.com/viewjob?jk=0fcf4253941cf9c7,software engineer
-indeed,Software Developer,Ispier Tech Private Limited,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=3f2191007e865e30,software engineer
-indeed,"Full Stack Developer(Laravel, Node.js & React.js)",Maxtra Technologies pvt ltd,"UP, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=a5d91b34cf99e806,software engineer
-indeed,Full Stack .Net Developer,Lattech,"Remote, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=e291e4283080e39a,software engineer
-indeed,Frontend Developer (Part-Time),Unidoc Healthcare Private Limited,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=506af400781347d6,software engineer
-indeed,Senior Full Stack Developer,BLUE REEF REAL ESTATE PRIVATE LIMITED,"DL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=7f6a34453349df56,software engineer
-indeed,Software Engineer III- Java AWS,JPMorganChase,"TS, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=4e20d3205ab00383,software engineer
-indeed,Full Stack Web Developer,Traits Global Solutions,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=a3cc0906bb79b97a,software engineer
-indeed,Full Stack Developer – ERP & Business Applications,Spice International,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=58b3375546bb5195,software engineer
-indeed,Full Stack Developer Intern,Green Ping Solutions,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=b59cca447439b90a,software engineer
-indeed,Web Developer (PHP/WordPress) - Mohali,Ocode Technologies,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=a05604e2ccd040da,software engineer
-indeed,Full Stack Developer,Design Tokri,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=b4d3bc422b84e0f1,software engineer
-indeed,Python/Django Developer,oCodewire,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=5483a4d7a3ca9ef2,software engineer
-indeed,ava Full stack Developer,Infosys,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=7de20f86f680bc96,software engineer
-indeed,Frontend Web Designer and Development,JB Software,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=170ab4031a983330,software engineer
-indeed,N8N Automation Developer,Plusclu,"Remote, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=799fcc9c64d4bcca,software engineer
-indeed,React Native Mobile App Developer,Amp Technology,"WB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=067045357be26f90,software engineer
-indeed,Software Engineer (Java),Newgen Software Technologies,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=429a30bbb38f1193,software engineer
-indeed,Junior iOS Developer,BitCot Technologies,"MP, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=8cfba847794910e7,software engineer
-indeed,"Java Full Stack Developer (ReactJS, Tauri, Rust & AI)",Integgral Corporate Services,"UP, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=6f774e45a6252b63,software engineer
-indeed,Applications Developer,Arlington County,"Arlington, VA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=5938ebc9adf8b9aa,software developer
-indeed,"Senior Software Engineer, Alerts - ThousandEyes (Hybrid)",Cisco,"Austin, TX, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=10c6b1964a0538dd,software developer
-indeed,"Graphics Software Engineer - Personas, Vision Products Software",Apple,"Sunnyvale, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=f1ba180f1970d38f,software developer
-indeed,PHP/MySQL Developer (January 2027),Bincom Dev Center,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=9c380f6df4c8b4f9,software developer
-linkedin,UI Engineer,Forward,"Santa Clara, CA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4499464496,frontend developer
-linkedin,"Software Engineer, Frontend",Otter.ai,"Mountain View, CA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4476914147,frontend developer
-linkedin,Senior Software Engineer - Frontend,Sigma,"San Francisco, CA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4426744716,frontend developer
-linkedin,Frontend Engineer,Evlo AI,"Raleigh, NC, USA",2026-12-31,False,https://www.linkedin.com/jobs/view/4506737833,frontend developer
-linkedin,Software Engineer - Frontend,CaseGuard,"Arlington, VA, USA",2026-12-31,False,https://www.linkedin.com/jobs/view/4507831575,frontend developer
-linkedin,"Senior UI Developer - Local to Pittsburgh, PA",CGI,"Pittsburgh, PA, USA",2026-12-31,False,https://www.linkedin.com/jobs/view/4498348893,frontend developer
-linkedin,"Front End Engineer II, Amazon Connect - Contact Control Panel",Amazon Web Services (AWS),"Seattle, WA, USA",2026-12-31,False,https://www.linkedin.com/jobs/view/4507819819,frontend developer
-indeed,Front-End Software Engineer 3,"Base-2 Solutions, LLC","Bethesda, MD, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=7423e153bd8a41ce,frontend developer
-indeed,Digital Front End Designer,Norfolk County Council,"Norwich, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=d9c6d6e4c827e46a,frontend developer
-indeed,Senior Creative Technical UX/UI Designer,Blazesoft,"Concord, ON, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=e9b3e2ccd822448c,frontend developer
-indeed,Product Designer (Fintech),Diaora Fine Jewels,"DL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=22c5aa84eeb92f19,frontend developer
-indeed,Wordpress Developer,Findbestincity.com,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=f806d93d1c4918d2,frontend developer
-indeed,Web Designer & Developer,CodeXstream,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=c88a5a96d2fa2872,frontend developer
-indeed,Shopify Website Development,Torch-it Pvt Ltd,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=cd0b233e6aa95f1b,frontend developer
-indeed,Java Full Stack Developer_Angular,Infosys,"TS, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=76a3c0dce2a8d35c,frontend developer
-indeed,Junior Programmer,CU*Answers,"Grand Rapids, MI, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=ffb9249af31959e5,backend developer
-indeed,Senior Software Engineer,Koniag Government Services,"Montgomery, AL, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=5e314147806d14a6,backend developer
-indeed,"Software Engineer (GoLang) - 2 Days ONSITE - Chicago, IL - FreeWheel",Comcast,"Chicago, IL, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=35e871e0feb3c367,backend developer
-indeed,Microsoft Power Platform Developer and Data Analyst,Booz Allen Hamilton,"Alexandria, VA, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=3264d8ed3e46fdb6,backend developer
-indeed,Software Engineer,Vantage,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=e54bfb7249f6fc7b,backend developer
-indeed,PHP Laravel Developer - Mohali,oCodewire,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=387edca2c10d2d73,backend developer
-indeed,Vb.net developer,Delivede,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=9410c9de3ed4a5da,backend developer
-indeed,Senior Java Developer,Concetto Labs,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=9997bf47e271e597,backend developer
-indeed,Python full stack Developer,Infosys,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=2cb97dc235556d10,backend developer
-indeed,Python Developer,Maarrs,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=3b136400ddfc6bbf,backend developer
-indeed,Java Developer – Experienced (2+ Years),VLABS & SOLUTIONS,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=24df76e1c3d5fa43,backend developer
-indeed,Specialist Software Engineer,Société Générale,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=00c9f35ba4953edc,backend developer
-indeed,Magento Developer (1–3 Years),oCodewire,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=216b1706aeb31e92,backend developer
-indeed,"Senior Backend Engineer – Python/TypeScript, LLM & AI Agents (Remote)",PSSGlobalTech,"Remote, India",2026-12-31,True,https://in.indeed.com/viewjob?jk=6f262bb71a54e2cf,backend developer
-indeed,Full Stack Engineer III,Deloitte,"Atlanta, GA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=0130ecf07f534e1f,full stack developer
-indeed,"Lead Full Stack .NET – AI, Azure,Angular",Cognizant,"Alpharetta, GA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=0afbc5065345b3c4,full stack developer
-indeed,MULTIPLE CAREER OPPORTUNITIES AT TENECE,Tenece Holding Ltd,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=74213c261ff0d1f8,full stack developer
-indeed,MERN Stack Developer,Zoptal Solutions,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=f17fd44dddd63488,full stack developer
-indeed,Node js developer,Zoptal Solutions,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=fcfeb1050bdedac5,full stack developer
-indeed,MERN Stack Developer – Fresher / Junior Developer,CodeXstream,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=7c90f6bff17ef5c4,full stack developer
-indeed,"Senior Node.js Developer (Full Stack), iGaming / Casino",Careermakers,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=b157192ed926690d,full stack developer
-indeed,"Full Stack Modernization Engineer (.NET, React & Cloud)",Kyndryl,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=257d54ddab209dd5,full stack developer
-indeed,"Full Stack Engineer, AS",Deutsche Bank,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=746607d3b779708e,full stack developer
-indeed,Senior Full Stack Developer,MPS Software Solutions,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=8d9c77d7084a4e4f,full stack developer
-indeed,IT Delivery,Infosys,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=c2fd8dfb43c14ad4,full stack developer
-indeed,"Software Engineer II (Performance Engineering, Dynatrace, Splunk, Jmeter, Java)",Mastercard,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=1da4fab8e9e96f48,full stack developer
-indeed,ServiceNow Platform Manager,Black Hills Federal Credit Union,"Rapid City, SD, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=05c50b9aaa649a2b,mobile developer
-indeed,Android Developer,Grin Technologies,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=7c8838ef947b5e80,mobile developer
-indeed,Android Developer,Capace Software Pvt. Ltd,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=7e442a54cfbac40c,mobile developer
-indeed,Android Developer,Infosys,"TS, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=8011ef684182f616,mobile developer
-indeed,Sr. Android Developer,Richlabz IT Solutions Pvt Ltd,"TS, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=dac1e550db9290ff,mobile developer
-indeed,iOS Developer,Infosys,"TS, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=1cccba6dbbf7107e,mobile developer
-indeed,Flutter Developer,VBA Technologies,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=738890da55015e58,mobile developer
-indeed,Sr. iOS Developer,Richlabz IT Solutions Pvt Ltd,"TS, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=ea7ffa2c856b0a82,mobile developer
-indeed,Data Analyst,Tresata,"Charlotte, NC, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=7362b04f461abd14,data analyst
-indeed,Data Analyst,Utah Transit Authority,"Salt Lake City, UT, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=1cd0a5472f38333b,data analyst
-indeed,RESEARCH DATA ANALYST II,California Correctional Health Care Services,"CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=d796caf326ab42dc,data analyst
-indeed,Exemptions Data Analyst,Department of Finance,"Manhattan, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=053628c26cfe2eae,data analyst
-indeed,Sr Analyst: Information Systems,Vail Resorts,"Broomfield, CO, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=a5534b3efb46da21,data analyst
-indeed,Substation Project Engineer,Pacific Gas and Electric,"Rocklin, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=7731edccfad3a012,data analyst
-indeed,Business Analyst,Pacific Service Credit Union,"Concord, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=13d90ad299569109,data analyst
-indeed,Business Intelligence Analyst,OnX,"Denver, CO, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=b4cb3c63979a8e5d,data analyst
-indeed,Business Intelligence Analyst,Onx Homes,"Austin, TX, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=14644983619f3f2d,data analyst
-indeed,Business Analyst (Banking Project in NY),NSD International,"New York, NY, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=b8fc8bdef1c90e58,data analyst
-indeed,GSOC Analyst,Securitas,"Redwood City, CA, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=d95fe5fd7baddd7b,data analyst
-indeed,Senior Product Analyst,Nationwide Building Society,"Glasgow, SCT, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=f90d4e91a4511f10,data analyst
-indeed,Business Analyst and Consultant,Monty's Tropical Rags LTD,"Birmingham, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=99c6e49ec25cc025,data analyst
-indeed,Lead Business Analyst(s),Standard Life plc,"Birmingham, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=ecd9b1577ff3795b,data analyst
-indeed,Senior Gaming Business Analyst (AI-Driven Analytics),Blazesoft,"Concord, ON, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=1d25539cc712aa10,data analyst
-indeed,Financial Analyst,Realtors Continent,"Lekki, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=594993824e7c5ef7,data analyst
-indeed,Equities Analyst,,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=cbcbf3f37ecf5d02,data analyst
-indeed,Senior Research Analyst,Activate Notifications,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=6a1f3c3a6c61e31b,data analyst
-indeed,Modeling and Simulation Systems Analyst (M&S),SAIC,"Kaiserslautern, RP, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=3ff04596eef0e468,data analyst
-indeed,Product Owner AWS Quick (m/w/d),Deutsche Kreditbank AG,"Berlin, BE, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=23b2ed0cdf692f0b,data analyst
-indeed,Product Marketing Professional,Siemens,"Frankfurt am Main, HE, Germany",2026-12-31,False,https://de.indeed.com/viewjob?jk=ad38c1a171540d43,data analyst
-indeed,"2028 | APEJ | Sydney | Global Investment Research Division, Equity Research | Summer Analyst",Goldman Sachs,"Sydney, NSW, Australia",2027-01-01,False,https://au.indeed.com/viewjob?jk=0d6f20e9e31519b9,data analyst
-indeed,Procurement Data Analyst (Fixed Term),Compass Group Australia,"North Sydney, NSW, Australia",2027-01-01,False,https://au.indeed.com/viewjob?jk=d5e1ce5a0906c20e,data analyst
-indeed,Data Analyst,Epicbliss Solutions,"Remote, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=9a468e796643843c,data analyst
-indeed,Data Analyst,Swarrnim infra,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=2fe3198c028b06ed,data analyst
-indeed,Data Analyst & Support,Kyzer software pvt ltd,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=0b36a09afe3ab6dc,data analyst
-indeed,Mutual Fund Research Analyst,NJ AMC,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=7a6194c85a4a70be,data analyst
-indeed,Business Analyst -,EXL Service,"HR, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=7fc3341a773f15da,data analyst
-indeed,Data Analyst Trainer,"Growthvik Technologies, Mohali","PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=a1452f2b525a2470,data analyst
-indeed,Sr. Business Analyst,Violet Infosystems Private Limited,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=729ba8da3a5619cb,data analyst
-indeed,Data Analyst & Support,Kyzer Software,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=df54a01fa7908858,data analyst
-indeed,Strategy & Business Intelligence - Associate/Senior Associate,JPMorganChase,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=e7e32ce2b632e97c,data analyst
-indeed,Senior Information Security Risk Analyst,Equiniti,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=e0a3e47b09d4fb6a,data analyst
-linkedin,"Advanced Data Scientist & Researcher, Mid",Booz Allen Hamilton,"Washington, DC, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4501060355,data scientist
-linkedin,Data Scientist,Booz Allen Hamilton,"Langley Forest, VA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4497287471,data scientist
-linkedin,"Principal, Data Scientist - Card Intelligence",Capital One,"McLean, VA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4507873934,data scientist
-linkedin,Senior Data Scientist,Ibotta,"Denver, CO, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4467274164,data scientist
-linkedin,Data Scientist - San Diego,Scripps Health,"San Diego, CA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4506769426,data scientist
-linkedin,Data Scientist - Payments Risk Management & Data analytics,PayPal,"San Jose, CA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4467957285,data scientist
-linkedin,Data Scientist,Guidehouse,"Baltimore, MD, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4484497772,data scientist
-linkedin,"Principal Data Scientist, Customer Protection Agentic Claims Data Science",Capital One,"McLean, VA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4507885316,data scientist
-linkedin,Data Scientist,Thomson Reuters,"Merrifield, VA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4492504779,data scientist
-linkedin,Data Scientist Associate/Data Scientist,Federal Reserve Bank of Cleveland,"Cleveland, OH, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4500879797,data scientist
-indeed,Sustainment Data Scientist I,Del Rey Systems and Technology,"Bedford, IN, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=3275ed66a05ec2bd,data scientist
-indeed,AI Engineer – Technology & Operational Transformation,Ten West Partners,"Remote, USA",2027-01-01,True,https://www.indeed.com/viewjob?jk=a6bc66260dc427a7,data scientist
-indeed,Analytics Engineer II,HCA Healthcare,"Nashville, TN, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=0e2378021dee25f0,data scientist
-indeed,Python AI Engineer - Applied Data Science - Assistant Vice President,Deutsche Bank,"New York, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=8de6121654fa7bfc,data scientist
-indeed,Senior AI/ML Software Engineer,CVS Health,"GA, USA",2027-01-01,True,https://www.indeed.com/viewjob?jk=069295365949e9d0,data scientist
-indeed,Early Careers: Applied AI Engineer,Fortinet,"Sunnyvale, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=783c6029fe85372d,data scientist
-indeed,Wildfire AI Seasonal Fire Forecasting Postdoc,University of Utah,"Salt Lake City, UT, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=db9f5ae8d94544e7,data scientist
-indeed,Senior AI Software Engineer,ChenMed,"Miami, FL, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=2d7e371b987113cc,data scientist
-indeed,"Founding Engineer, Recommender Systems",CLERA,"San Francisco, CA, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=036591ae759e7ecb,data scientist
-indeed,Data Scientist,AffirmedRx PBC,USA,2026-12-31,True,https://www.indeed.com/viewjob?jk=406f1f850e0bc3d1,data scientist
-indeed,Quant Trading Data Scientist / AI Engineer,SSE PLC,"Perth, SCT, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=27150e14611de57d,data scientist
-indeed,"Director, Rapid Transit Program Data, Analytics & Reporting",Metrolinx,"Toronto, ON, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=7ffb7c72feac4b27,data scientist
-indeed,Senior Data Scientist (m/w/d),Deutsche Kreditbank AG,"Berlin, BE, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=0e3fbf502b27fb0a,data scientist
-indeed,Senior scientist in host-microbe interactions (m/w/d),LMU Klinikum München,"München, BY, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=426e629a35bf76b0,data scientist
-indeed,data science faculty,AXIONZ,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=dda87e0a631ef2a8,data scientist
-indeed,Part-Time AI Expert – Mathematical Sciences,SkillDZire Technologies Pvt Ltd,"Remote, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=425e74c6a5db2484,data scientist
-indeed,Data Science Internship,CodingcloudInstitute,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=a6a02ed5cde6426c,data scientist
-indeed,"Data Scientist, AI/ML/DL Engineer, GenAI Engineer",Infosys,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=7b5a55feb6268729,data scientist
-indeed,Senior AI Automation Engineer – AI Agents & Business Growth,PLUS UAE,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=4b2fc6c0c359250e,data scientist
-indeed,Cybersecurity Cloud Engineer (AWS Infrastructure),ASRC Federal,"Fort Meade, MD, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=ae6c49db582370bf,devops engineer
-indeed,Databricks & SQL Platform Engineer,Leibel Insurance,"Toronto, ON, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=0413222e97091999,devops engineer
-indeed,"Backend Engineer, Java (Mid–Senior)",The Jo Properties,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=6db49fdcc18fab5c,devops engineer
-indeed,"Backend Engineer, Golang (Mid–Senior)",Flex,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=9d8881a13fab2c11,devops engineer
-indeed,PROGRAM DIRECTOR (TECHNICAL),Tenece Holding Ltd,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=82ebd5063105d751,devops engineer
-indeed,Sr. DevOps Engineer,Marqade Infonet Pvt. Ltd.,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=a82ca091df29fd5d,devops engineer
-linkedin,Help Desk Technician I,"Robertson, Anschutz, Schneid, Crane & Partners, PLLC","Boca Raton, FL, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4507860532,IT support
-linkedin,IT Support Specialist II,Perry Homes,"Austin, TX, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4500831836,IT support
-linkedin,Jr. Help Desk Technician,"ITS, LLC","Colorado Springs, CO, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4206608691,IT support
-linkedin,IT Technician,Antares,"Los Angeles, CA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4484266057,IT support
-linkedin,IT Support Technician,Total Quality Logistics,"Cincinnati, OH, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4462328334,IT support
-indeed,Technical Support Specialist,Agape Medical Supplies,"Atlanta, GA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=b5f1c8af44befc7a,IT support
-indeed,IT Help Desk Specialist,Computer Transition Services,"Midland, TX, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=0bdcad4643a6a795,IT support
-indeed,Technical Support Specialist,Novum Pharmaceutical Research,"Las Vegas, NV, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=7ba2b0ea189b4edb,IT support
-indeed,IT Support Specialist,CONSUMER AND WORKER PROTECTION,"New York, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=a9bf089d8071e28d,IT support
-indeed,IT Service Desk Analyst,Huntington Bank,"Tupelo, MS, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=7b49fc140c0ccb84,IT support
-indeed,Geek Squad Agent (Retail Store),Best Buy,"MS, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=32ab8c3ab7a8c227,IT support
-indeed,"Senior IT Technician, Dental MSP",Vigilant Harbor,"Remote, USA",2026-12-31,True,https://www.indeed.com/viewjob?jk=fcc1b9e941e492d5,IT support
-indeed,Service Desk Technician I,Ntiva,"McLean, VA, USA",2026-12-31,True,https://www.indeed.com/viewjob?jk=d3047b06d694c5dc,IT support
-indeed,Desktop Technician Lead,"Weil Group, Inc","Barceloneta, PR, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=2bcc7783c3fb8dcb,IT support
-indeed,Technical Support Representative I (Part-time),South Central Communications,"Cedar City, UT, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=a3ded8087321ee62,IT support
-indeed,Computer Resources Specialist 1,UC Davis,"Davis, CA, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=6e6be7588ae0cdec,IT support
-indeed,I.T. Support Technician,Station Casinos,"Las Vegas, NV, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=8bb1675def72bbfd,IT support
-indeed,Computer Scheduler / Overnight,State of Indiana,"Indianapolis, IN, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=22ac7aed3aa88558,IT support
-indeed,Guest Support Specialist - Tech Support Call Center (Full Time or Part Time),Ovation Networks,"Cedar Rapids, IA, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=8b5e40826493fbd2,IT support
-indeed,IT Engineer - Cyber Security Focus,System I T Ltd,"Carlisle, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=0520e294464f8401,IT support
-indeed,Product Enablement Manager – Pollen,Sainsbury’s,"London, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=7cc570b780f7b72e,IT support
-indeed,JUNIOR IT TECHNICIAN – MSP TECH,Forbes IT Solutions Ltd.,"North Vancouver, BC, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=782d6bd5f50d4916,IT support
-indeed,System Administrator (IT Service),TLC Solutions,"Terrace, BC, Canada",2027-01-01,True,https://ca.indeed.com/viewjob?jk=7b8e724e11d06dc2,IT support
-indeed,SCADA / IoT Technical Support Specialist,SCADACore,"Calgary, AB, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d,IT support
-indeed,"General Manager, New Ventures",Flex,"Kano, KN, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=ebd59bc96032af7f,IT support
-indeed,Entrepreneur in Residence (EIR),Jobgether,"Kano, KN, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=fdbbae0f404bc11d,IT support
-indeed,Project Associate,Activate Notifications,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=4b88f2bca5784bb0,IT support
-indeed,Programmes & Community Associate (Volunteer),Egatee Online Nigeria,"Ibadan, OY, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=e4397267100a8031,IT support
-indeed,Entrepreneur in Residence,Vicerhatech Limited,"Kano, KN, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=f933a3902c66594a,IT support
-indeed,Food & Beverage Manager,Sofomation,"AK, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=06c7fe561592a5fc,IT support
-indeed,Lead Spa Host,World Bank Group,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=2ffed7af592987bf,IT support
-indeed,Growth Marketing Manager,UNDP Careers,"OS, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=7cb8f9b95732c019,IT support
-indeed,Medical Officer,Stratedge II Marketing and Technology Integration Limited (SIIMTIL),"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=8fa153c9b3d5ad8b,IT support
-indeed,Business Development & Recruitment Associate,Motherland Humans,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=88b2329db5406783,IT support
-indeed,Chief Executive Officer,Flex,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=3d6aac1eb116b216,IT support
-indeed,Mitarbeiter Software-Support/Technischer Kundensupport (m/w/d) – Homeoffice deutschlandweit möglich,PHCOM GmbH,"Home Office, Germany",2027-01-01,True,https://de.indeed.com/viewjob?jk=581b801f0459b114,IT support
-indeed,IT-Systemadministrator Lingen (m/w/d),Schulstiftung im Bistum Osnabrück,"Osnabrück, NI, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=813b9dca92f0e0e3,IT support
-indeed,Head of Customer Success (Legal Tech),legartis technology AG,"Berlin, BE, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=b57fa0bd534b7070,IT support
-indeed,SYSTEM ADMINISTRATOR - Models and Simulation Virtualization,SAIC,"Kaiserslautern, RP, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=fba46b3aaa305947,IT support
-indeed,Desktop Support Engineer,Icare,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=d841ae451284eb04,IT support
-indeed,System Administrator,Bhima jewellery,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=1d84450e7228e52d,IT support
-indeed,Technical Support Engineer – 3D Printing,Numaker Asia LLP,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=9fdd30b612bdc0bd,IT support
-indeed,Technical Support Executive,uTrade Solutions Pvt Ltd,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=40cbdd9a47248a51,IT support
-indeed,Sr. Technical Support,Alhind Tours and Travels Pvt Ltd,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=d489b147484d546f,IT support
-indeed,System Administrator,Mentor Bee Eduverse,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=a653bbe33c2abcd3,IT support
-indeed,Technical Assistant (Application & Software Support),Sahakari Race Plus,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=af22eefe89f9e361,IT support
-indeed,Jr. Technical Support Executive,Alhind Tours and Travels Pvt Ltd,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=4bee67594b13e1ad,IT support
-indeed,Intern / Trainee - Systems Administrator,TechMonarch Infocom LLP,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=17e8c49e341bee42,IT support
-indeed,IT Technician,I SERVER INFOTECH,"WB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=057dfb8fed73e6fe,IT support
-indeed,IT Support Engineer -Field,Cybil Infra Solutions,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=6efa73d62d12284b,IT support
-indeed,Lead Generation Specialist - IT / Database Industry,systosoft,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=1b9f55275dbb1a4d,IT support
-indeed,Network Administrator,Kyndryl,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=76c87bac9d2e8828,IT support
-indeed,Regional IT Service Desk Manager,Levi Strauss,"KA, India",2026-12-31,False,https://in.indeed.com/viewjob?jk=c237b34c538ed965,IT support
-indeed,IT & Accounting Internship 2027,Synkx (Pty) Ltd,"Lone Hill, GP, South Africa",2027-01-01,False,https://za.indeed.com/viewjob?jk=613e585536ce1286,IT support
-indeed,"Promotional Driver - Farmfoods, Vryburg",VKB Group,"Vryburg, NW, South Africa",2027-01-01,False,https://za.indeed.com/viewjob?jk=d75c5f3513d4ccee,IT support
-indeed,Lounge Operations Lead,Coco Vogue Beauty Bar,"Tygervalley, WC, South Africa",2027-01-01,False,https://za.indeed.com/viewjob?jk=ea0688f6581e39a8,IT support
-indeed,"Senior Product Manager, Accounting",Zillow,"Remote, USA",2027-01-01,True,https://www.indeed.com/viewjob?jk=25b32d5f9814ca6a,product manager
-indeed,Engineering Product Manager,Cisco,"Milpitas, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=267cb291fd97d214,product manager
-indeed,Senior Product Manager Wireless Hardware,Cisco,"Milpitas, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=637fdf4b01edc9aa,product manager
-indeed,CX AI Interventions Product Lead (Digital Product Manager Lead),Elevance Health,"Atlanta, GA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=d0a93e031ca71e07,product manager
-indeed,Sr. Product Manager,FLEXI SOFTWARE,"Remote, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=74ba0072cba3bdd8,product manager
-indeed,"Product Manager, Digital Catalog",Amentum,"Springfield, VA, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=07077dc47193a17b,product manager
-indeed,"Senior Digital Product Manager - AI Innovation – Full-Time, Days",Texas Health Resources,"Arlington, TX, USA",2026-12-31,True,https://www.indeed.com/viewjob?jk=d1c1221824095145,product manager
-indeed,Senior Product Marketing Manager,CLERA,"San Francisco Bay Area, CA, USA",2026-12-31,False,https://www.indeed.com/viewjob?jk=2c6fd9d00bb1af5d,product manager
-indeed,Product Manager,Nationwide Building Society,"Glasgow, SCT, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=14c53fcffe617f14,product manager
-indeed,Senior Client Insight Manager,Sainsbury’s,"London, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=6b0f5fba649501a1,product manager
-indeed,Project Management opportunities (Offshore Delivery),SSE PLC,"Aberdeen, SCT, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=00be71f16ab7ffcb,product manager
-indeed,Finance Manager in Markets Technology - Senior Associate,JPMorganChase,"London, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=d280757cc361c34c,product manager
-indeed,Shift Manager,Greggs,"Llandudno, WLS, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=6acdc70022de4e30,product manager
-indeed,Wealth Manager,NatWest Group,"Glasgow, SCT, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=95cd37a4da902e41,product manager
-indeed,Warehouse Operative,Lidl,"Northfleet, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=52a4fb924c26505a,product manager
-indeed,Pricing Manager,Admiral Group,"Cardiff, WLS, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=e7f4f627936e3e65,product manager
-indeed,Product Manager - Electrical,Sandy Park,"Halesowen, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=aacac4a96703df47,product manager
-indeed,General Assistant - Home Department,Frosts Garden Centre Ltd,"Milton Keynes, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=315b80012f2195d5,product manager
-indeed,Demand Planning Manager - Nordics/Benelux,General Mills,"Uxbridge, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=212e79f12994c88a,product manager
-indeed,Client Services Manager,Bleckmann,"Lutterworth, ENG, UK",2026-12-31,False,https://uk.indeed.com/viewjob?jk=957b7fbb76d807b1,product manager
-indeed,EMEA Strategic Deal Program Manager,CoreWeave Europe,"London, ENG, UK",2026-12-31,False,https://uk.indeed.com/viewjob?jk=c1dd54cf0ac47dbc,product manager
-indeed,Head of Wellbeing,Wellbeing,"London, ENG, UK",2026-12-31,False,https://uk.indeed.com/viewjob?jk=f469bf7777f1a7e6,product manager
-indeed,Customer Team Member,Co-op Group,"London, ENG, UK",2026-12-31,False,https://uk.indeed.com/viewjob?jk=63a6d2c11a44a6be,product manager
-indeed,Assistant Purchasing Manager,Four Seasons,"London, ENG, UK",2026-12-31,False,https://uk.indeed.com/viewjob?jk=e2a2bd874b69de65,product manager
-indeed,Spa Manager,The Pig - near Bath,"Cirencester, ENG, UK",2026-12-31,False,https://uk.indeed.com/viewjob?jk=c58dab86157faf64,product manager
-indeed,Senior Product Manager,Blazesoft,"Concord, ON, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=5aa010a823f58bd5,product manager
-indeed,"Senior Manager, Money Movement",BMO Financial Group,"Toronto, ON, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=4826d25e9b88ee1d,product manager
-indeed,"Gestionnaire, développement logiciel - ShareGate",Workleap,"Gatineau, QC, Canada",2026-12-31,True,https://ca.indeed.com/viewjob?jk=af15bd77b11ff49e,product manager
-indeed,"Director, Digital Delivery",Flair Airlines Ltd.,"Edmonton, AB, Canada",2026-12-31,False,https://ca.indeed.com/viewjob?jk=831edf1bcdd08499,product manager
-indeed,"Sr Mgr, Actions&Offer Decision",Rogers Communications,"Toronto, ON, Canada",2026-12-31,False,https://ca.indeed.com/viewjob?jk=1015ef3eda150e39,product manager
-indeed,Program Manager,Ebun Platforms,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=8e2130cd48904917,product manager
-indeed,CUSTOMER OPERATIONS OFFICER,Sigma Consulting Group,"Ikeja, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=f39e8910d9024446,product manager
-indeed,Inventory Officer,The Ajala Game Store,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=2489bd701d1d1b0b,product manager
-indeed,Unit Manager,Activate Notifications,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=41ae3dadb77958ab,product manager
-indeed,Digital Solutions Specialist / Technical Sales Executive,Sigma Consulting Group,"Ikeja, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=4cc33302bfdcb551,product manager
-indeed,BRANCH COORDINATOR / CUSTOMER SERVICE & FULFILMENT EXECUTIVE,Sigma Consulting Group,"Abuja, FC, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=07a4fcbc738c66d3,product manager
-indeed,Partnerships Manager,Amana Staff,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=649030ffb8091f38,product manager
-indeed,Wealth Manager,Mindal Recruitment Agency,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=7ec308a11d4ffd4a,product manager
-indeed,FIELD SALES REPRESENTATIVE,Sigma Consulting Group,"Ikeja, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=d992c84e282950e8,product manager
-indeed,Biomedical Engineer,Sigma Consulting Group,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=f510578020b4ed0a,product manager
-indeed,Associate Product Manager,Royal Exchange Finance Company Ltd,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=b10a12188a42d471,product manager
-indeed,Product Manager,DIGITAL VIRGO,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=250ce40b2cbd4eda,product manager
-indeed,Business Operation Manager,IOTA Group,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=b32e4a0e4c5f9487,product manager
-indeed,Manager - Business Development,Infinity Group of Companies,"DL, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=54330ec08f0ab913,product manager
-indeed,Analytics Manager (Customer Intelligence),Ventura Securities Ltd,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=47c01b25e625718e,product manager
-indeed,Sales Manager,SRI SWARNAMBIGAI JEWELLERS,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=d9c3435b357e404c,product manager
-indeed,E-Commerce Manager,BabyOrgano,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=148378ea2161d6bd,product manager
-indeed,International Sales & Export Manager,Prodigy Foods Pvt. Ltd.,"CH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=282f54cbb1e3c1f7,product manager
-indeed,Online Reputation Manager-Ecommerce Brand,Conor,"Remote, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=699891f4eaa4d502,product manager
-indeed,"Assistant Vice President - Corporate Employee Banking Manager, MSF",HSBC,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=93eb6f57a114e71d,product manager
-indeed,Manager - International Sales(Agro commodities),PURSUIT INDUSTRIES,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=31d331295f85498f,product manager
-indeed,Senior Marketing Manager,AKVM Solutions Private Limited,"HR, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=2fbd15c9c79f7c18,product manager
-indeed,Customer Relationship Manager,Finviyon Bussiness Solutions,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=22954ab50ee1c965,product manager
-indeed,Elite Relationship Manager - WC_Working Capital_0412__1052985,Kotak Securities Ltd,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=f158838030f9a25c,product manager
-indeed,Sales Manager/Asst. Sales Manager,Marriott International,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=5785dd67524e4580,product manager
-indeed,Sr. Business Development Manager || at Pune and Kolkata ||,ThingsUp,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=24ae22237d150a25,product manager
-indeed,Marketplace Catalog Manager,Empyrealz Commerce,"Remote, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=b4bb65d66cf464fd,product manager
-indeed,BRANCH MANAGER,VYAPARAVIJAYAM TRADES & AGENCIES PVT.LTD,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=b8fd098799c4e778,product manager
-indeed,Relationship Manager - HF_HOUSING FINANCE_0412__1096716,Kotak Securities Ltd,"HR, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=c98248ae3e6af590,product manager
-indeed,Sales Manager,Usam Smart Living,"RJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=7b396a717d3635d6,product manager
-indeed,Product Manager_Personal Loan_0408__1114864,Kotak Securities Ltd,"MH, India",2026-12-31,False,https://in.indeed.com/viewjob?jk=3740678f6e3ce919,product manager
-indeed,Product Manager_WBG HO / IPO / CIP_0219__1005672,Kotak Securities Ltd,"MH, India",2026-12-31,False,https://in.indeed.com/viewjob?jk=8278970d4f37c1e1,product manager
-indeed,Branch Manager| Vellore,CSB BANK LTD,"TN, India",2026-12-31,False,https://in.indeed.com/viewjob?jk=b229dd1b546a8199,product manager
-indeed,Relationship Manager_ILG (Infrastructure & Logistics Group)_0649__1000737_HRR,Kotak Securities Ltd,"DL, India",2026-12-31,False,https://in.indeed.com/viewjob?jk=2248f8acfb46b03d,product manager
-linkedin,#24467 - QA Test Analyst I,QualityAI,"Austin, TX, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4501056149,QA tester
-linkedin,Software Quality Analyst II,Soni,"Exton, PA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4503910549,QA tester
-linkedin,Quality Engineer-Functional,IBM,"San Francisco, CA, USA",2026-12-31,False,https://www.linkedin.com/jobs/view/4490467513,QA tester
-indeed,QA Engineer,CLERA,"San Francisco, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=3dc8738dae956449,QA tester
-indeed,QA Engineer,Kforce,"Montgomery, AL, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=9e240ba40207f327,QA tester
-indeed,Quality Assurance Lead Tester,New York City Department of Environmental Protection,"Queens, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=77aab8f70623485f,QA tester
-indeed,Senior Software Development Engineer in Test - Datacenter Server OS,NVIDIA,"Santa Clara, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=638fc8001e034f86,QA tester
-indeed,Automation Engineer,NiyamIT,"Ashburn, VA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=c96167711605d334,QA tester
-indeed,Software QA Tester,aviasole technologies,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=911e2db912cdad7b,QA tester
-indeed,Graphic Designer,mophie,"Midvale, UT, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=4e4afcea2a122c14,graphic designer
-indeed,Print Shop Customer Service & Graphic Design Assistant,Deco Event Ltd,"London, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=b64b77d2171c4b3f,graphic designer
-indeed,Graphic Designer,Skintech,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=80dd03f8187384e2,graphic designer
-indeed,Video Editor and Graphics Designer,Conor,"Remote, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=87fc613b41e4cc9e,graphic designer
-indeed,Creative Graphic Designer,braintech it solutions pvt. ltd,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=ed26caf9af071c57,graphic designer
-indeed,Website Designer & E-commerce Creative Specialist,Divine Trends,"UP, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=92f79bc0bbc1190c,graphic designer
-indeed,Creative Head,Chennai rice industries,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=d4d165d0f855d5a0,graphic designer
-indeed,Graphic Designer,RAS BEAUTY PVT LTD,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=596e382b0c0712b6,graphic designer
-indeed,Graphic Designer & Video Editor,SJV,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=b1b57cc5f7307a34,graphic designer
-indeed,Graphic Designer,Admya Infotech PVT LTD,"MP, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=e5a177a54697fa5d,graphic designer
-indeed,Graphics Designer,Sign track Advertising,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=61f5caabd97cf679,graphic designer
-indeed,Graphics Designer,Insbix Digital,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=a5642509f87d5841,graphic designer
-indeed,"Graphic Designer, Video Editor",VBA Technologies,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=53a6a3fd915da8fb,graphic designer
-indeed,Senior Graphic Designer – Fragrance & Beauty Industry,Multi Import,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=363f6ab775618737,graphic designer
-indeed,Creative Designer & Video Editor,Medowa Global Private Limited,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=169ab8af826d71c1,graphic designer
-indeed,Graphic Designer,Urban Cruise Car Rental,"UP, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=d4ee305b1461580c,graphic designer
-indeed,3D Graphic Designer,Sounce Retail Pvt Ltd,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=c4bf12c9b22f1ff8,graphic designer
-indeed,Graphic Designer & Video Editor,FIAT,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=5bf0676b9c0decb2,graphic designer
-indeed,Graphic & Web Designer along with Social Media Manager,H.M.International,"WB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=dbdefc26d18aec32,graphic designer
-indeed,Graphic Designer,Wikpolt Softwares,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=f4dfc5aa7c956ec9,graphic designer
-indeed,Graphic Designer,CREATIVE,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=7ebf4b8a1f73126a,graphic designer
-indeed,Graphic Designer & Digital Media Executive,Zinqe Med. (A UNIT OF ZEMER BUSINESS DEVELOPMENTS PVT LTD),"OR, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=a0a9d4b142c26899,graphic designer
-indeed,Creative Coordinator,K R APPAREL,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=0e2837e76743863e,graphic designer
-indeed,Textile Graphic Designer tutor,Aarasoft,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=3e7aeb90bcb74458,graphic designer
-indeed,Video and Motion Graphic Designer,DB CONSUMER PRODUCTS,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=84754e8edf6858f2,graphic designer
-indeed,Graphic Designer & Video Editor,Studio Forge Private Limited,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=5a46bc3d26d8d592,graphic designer
-linkedin,Senior UI Designer,HiveWatch,"El Segundo, CA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4505772438,UI UX designer
-linkedin,UX Designer,Siemens Digital Industries Software,"Mason, OH, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4447675880,UI UX designer
-linkedin,"Product Designer, FigJam",Figma,"New York, NY, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4499753863,UI UX designer
-linkedin,Senior Product Designer,Greenlight,Atlanta Metropolitan Area,2027-01-01,False,https://www.linkedin.com/jobs/view/4501055568,UI UX designer
-linkedin,Product Designer,Meta,"Bellevue, WA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4254867651,UI UX designer
-linkedin,"Sr Designer, Visual Design - Global UXUI Experience Design",Universal Studios Hollywood,"Universal City, CA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4492788133,UI UX designer
-linkedin,Principal UX Designer,teamLFG,USA,2027-01-01,False,https://www.linkedin.com/jobs/view/4492274228,UI UX designer
-linkedin,Product Designer,Warp,"Canada, KY, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4482556985,UI UX designer
-linkedin,Sr. User Experience Designer,AppFolio,"Denver, CO, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4484773173,UI UX designer
-linkedin,"AI Experience Designer, United States - BCG X",BCG X,"New York, NY, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4486921615,UI UX designer
-linkedin,"Vice President, Product Design",Archer,"New York, NY, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4506765815,UI UX designer
-linkedin,"Senior UX Designer (hybrid Chicago, IL or Buffalo, NY)",RT Specialty,"Chicago, IL, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4491351632,UI UX designer
-linkedin,Sr. Product Designer,Book of the Month,"New York, NY, USA",2026-12-31,False,https://www.linkedin.com/jobs/view/4507846092,UI UX designer
-linkedin,Senior User Interface Design Engineer,Humana,"New York, NY, USA",2026-12-31,False,https://www.linkedin.com/jobs/view/4490816537,UI UX designer
-linkedin,"Associate Designer, User Experience",Leviton,"New Orleans, LA, USA",2026-12-31,False,https://www.linkedin.com/jobs/view/4484237856,UI UX designer
-linkedin,Game UI/UX Designer (Mandarin Required),Bitus Labs,"Irvine, CA, USA",2026-12-31,False,https://www.linkedin.com/jobs/view/4491014556,UI UX designer
-indeed,Senior Product Designer,XPS Group,"Leeds, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=584340d6f9d129ee,UI UX designer
-indeed,Senior Product Designer (m/w/d),NDI - Neue Deutsche Infrastruktur GmbH,"Berlin, BE, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=d1c0a04a3ba1bd81,UI UX designer
-indeed,UI/UX Designer Internship,mxpertz,"MP, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=b8d24863f61b927d,UI UX designer
-indeed,Web Designer,Pancharatna Ventures Pvt. Ltd.,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=3f92a66ac9e7fca3,UI UX designer
-indeed,Solution Design Manager,KARDEX,"Hertford, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=b09d215a81304d50,product designer
-indeed,UX Researcher,XPS Group,"Edinburgh, SCT, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=8d9ede523fe1c461,product designer
-indeed,Senior Data Engineer - 3-months Contract,MAR SLEEVA MEDICITY PALAI,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=7af2846ae8a86073,product designer
-indeed,"Senior Product Designer (Berlin, 50–100%)",legartis technology AG,"Berlin, BE, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=75bb9c0aaf76a482,product designer
-indeed,"Production Manager, Live Events (Produktionsleitung) (m/f/d), 50%, German required",Hatch Community Events UG,"Berlin, BE, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=075ca6c2ede1b70a,product designer
-indeed,"Conference Project Manager (Projektmanagement) (m/f/d) 50%, German required",Hatch Community Events UG,"Berlin, BE, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=87847cbbb7975de4,product designer
-indeed,3D max stage and stall designer,multimedia communications,"DL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=13a3954696042e85,product designer
-indeed,Product Designer,Clear Cover Insurance,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=1a9d9c9df2f32d08,product designer
-indeed,Junior Designer,Phantom Hands,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=e6ea3ec842f44d49,product designer
-indeed,Mechanical Design Manager,MeLoad Works Pvt. Ltd.,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=b5470dba635b25a7,product designer
-indeed,Architect,Dreamcarve,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=92df03fed8323f1f,product designer
-indeed,Fashion Designer cum Merchandiser,Zillion Exports,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=e2ac16c750b9ddbf,product designer
-indeed,AI/ML Developer - Generative AI & AI Agents,oCodewire,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=de488a3fe28ea18e,product designer
-indeed,PCB Layout Engineer (Altium Designer),Argus embedded systems,"TS, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=dac5389da62e4baf,product designer
-linkedin,Senior Video Editor,Royal Caribbean Group,"Miami, FL, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4484751219,video editor
-linkedin,PEP - Freelance YouTube Video Producer/Editor,Versant Media,"Stamford, CT, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4504352089,video editor
-linkedin,Senior Creative (Hybrid) - Design Studios,Boston Consulting Group (BCG),"Atlanta, GA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4492110253,video editor
-linkedin,Social Producer,Novig,"New York, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4491772380,video editor
-linkedin,Creative Media Producer,Rice University,"Houston, TX, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4499767817,video editor
-indeed,Videographer,mophie,"Midvale, UT, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=4faa9ec2de0601da,video editor
-indeed,Video Editor,Franchisebazar,"Lagos, LA, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=d592af0b34fea881,video editor
-indeed,​Video Editor & YouTube Content,INDIANxKR,"Remote, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=aee003d90596eb26,video editor
-indeed,Remote - full-time Video Editor – YouTube & Social Media,Migration Unlocked Pty Ltd,"Remote, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=a0b509e1624bce5a,video editor
-indeed,Sr. Video Editor,Techqware Technologies,"UP, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=352bd29cf9fd5781,video editor
-indeed,Video Editor,Admya Infotech PVT LTD,"MP, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=ad3cea83a896f836,video editor
-indeed,Videographer and Video Editor,Samurai Labs,"CT, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=a3811cdf2ea46edb,video editor
-indeed,Video Editor,NB Media Tech Private Limited,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=6d147a5698d7b069,video editor
-indeed,Video Editor,Velan HR Solution,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=046b90e453ad080f,video editor
-indeed,Video Editor,Beyon Studios,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=90a11a6edd997536,video editor
-indeed,Junior Video Editor,Piksel Studio,"WB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=70ca0d57a55831d4,video editor
-indeed,Video Editor,SLBS MARKLANCE,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=18e7b3fd7e9e0d5e,video editor
-indeed,Videographer & Editor,MCIND Vision Abroad,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=fee39afee569659a,video editor
-indeed,Video Editor Intern,landmark media,"DL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=a27cbd5606c7c648,video editor
-indeed,Senior Video Editor,The Creatives Block,"DL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=89bfa6301501bf5f,video editor
-indeed,Social Media Content Creator & Video Editor,The Brand Makeover,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=95a927d6f9590fe8,video editor
-indeed,AI Video Editor,Zennex Media,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=bfa18741830d2b31,video editor
-indeed,Video Editor,Candier Photography,"TN, India",2026-12-31,False,https://in.indeed.com/viewjob?jk=d29e4581f6086c1c,video editor
-linkedin,Motion Graphics Designer,The RealReal,"New York, NY, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4491367387,motion designer
-linkedin,Sr. Brand Designer,OKX,USA,2027-01-01,False,https://www.linkedin.com/jobs/view/4499760792,motion designer
-linkedin,3D Animation & Motion Graphics Intern - Summer 2027,WSP in the U.S.,"Bend, OR, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4484745851,motion designer
-indeed,B2B Marketing Designer,Sainsbury’s,"London, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=7f9c066536ab255f,motion designer
-indeed,Game Animator,Infyle Technologies,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=093c892aac9d2d16,motion designer
-indeed,Creative Designer,Fair Future Overseas Educational Consultancy Pvt Ltd,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=75e293e7bfa942fb,motion designer
-indeed,Tiktok Shop Livestream Host and Content Creator - Lady outfits,VIPStreamers,"Irving, TX, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=799c2b192d233d60,content creator
-indeed,Social Media Content Creator,YAASA West African Kitchen,"New York, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=6f8ade3dc64e76eb,content creator
-indeed,"Assistant Manager, Content Creator, Corporate Communications, North America",The Estée Lauder Companies,"New York, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=3c53e481245f5e17,content creator
-indeed,In-House Marketing Lead (Creative & Community Director),Icon Padel Aventura,"Aventura, FL, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=087342007dc8c967,content creator
-indeed,Senior Marketing Manager,Drive Shack,"West Palm Beach, FL, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=8412e4188b02af26,content creator
-indeed,"Senior Marketing Manager, Windows Category & Surface Marketing",Qualcomm,"Washington, DC, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=6b4df04e7f2d2e1a,content creator
-indeed,Senior Specialist of Content - Whistler Blackcomb,Vail Resorts,"Whistler, BC, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=d6dce5a153b7a98b,content creator
-indeed,CONTENT CREATOR,Sigma Consulting Group,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=e689cb0305b2bd45,content creator
-indeed,Video Editor & Creative Content Creator,Promoter India(Together we grow your brand),"UP, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=263c3854b7d81492,content creator
-indeed,Content Creation on mental health,Jan Elaaj,"Remote, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=26fdc2322f95af6d,content creator
-indeed,Wedding content creator,Aka Nazariya,"DL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=17b3ae4dae5e431e,content creator
-indeed,Content Creator,BabyOrgano,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=ebbee20ed3a4ffb8,content creator
-indeed,Video Content Creator (Personal Brand + Real Estate) - Shoot & Edit Reels,Suvidhi Projects,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=20371c8d75b8de39,content creator
-indeed,Freelance Content Creator,Blockbuster,"OR, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=f9fad5ac36bdb3cf,content creator
-indeed,Creative Content Creator,Trekup India,"UL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=f7bd77dfbe7add5d,content creator
-indeed,Content Creator,Alpino Health Foods Pvt. Ltd.,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=095727c3e459fd80,content creator
-indeed,Content Creator,Kallarackal Ladies Collection,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=0a34d05f2ca46ec7,content creator
-indeed,Social Media Content Creator,IIT GUIDE,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=fc19881749d51871,content creator
-indeed,Social Media Content Creator,BLOCKBUSTERS,"OR, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=48a249765484e0f8,content creator
-indeed,Travel & Adventure Content Creator,Trekup India Adventures Pvt. Ltd.,"UL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=69e8324ee6b7e027,content creator
-indeed,Social Media Assistant & Content Creator,Institute of Management And Technology,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=d4fd27aa129295dc,content creator
-indeed,Social Media Manager,roop vatika by raj arora,"DL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=c42f4ef2ebf45d50,content creator
-indeed,Social Media Content Creator,Mathew Voyages Private Limited,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=c54600b4892d257f,content creator
-indeed,"Content Creator, Graphic Designer & Video Editor - Real Estate",Bhagyodaya Realtors Pvt Ltd.,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=e3be6762034f1265,content creator
-indeed,Social Media Manager cum video editor,Mor. Clothing,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=ae195cd7fd4e4d9f,content creator
-indeed,Social Media Manager,FSK,"PB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=6e3dcbb064b814af,content creator
-indeed,Content Creator / Video Shooter,SHREE HARI HOME TEXTILES,"GJ, India",2026-12-31,False,https://in.indeed.com/viewjob?jk=e409c42eafab6657,content creator
-indeed,Social Media Script Writer ( Urgent Hiring ),RSC PROJECTS PVT. LTD,"WB, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=cd3d43881a95add3,copywriter
-indeed,Creative Content & Scriptwriter,SEEK INDIAZONE NET PRIVATE LIMITED,"KL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=e65f1999d64df1ec,copywriter
-indeed,Intern - Content and Script Writer,UNIVEST COMMUNICATION TECHNOLOGIES PRIVATE LIMITED,"HR, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=48f5686e6af53a6b,copywriter
-indeed,Social Media Executive – Reels & Content (Fashion Brand),Shivali Iconic Trends Pvt Ltd,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=dd152068a6e94333,copywriter
-indeed,Junior Copywriter,Raisha Global services,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=7a687a69b03042b4,copywriter
-himalayas,Senior Software Engineer,Infios,Mexico,2027-01-01,True,https://himalayas.app/companies/infios/jobs/senior-software-engineer?utm_source=api,software engineer
-himalayas,Senior Full-Stack Engineer - 3-Months Contract,COGNNA,India,2027-01-01,True,https://himalayas.app/companies/cognna/jobs/senior-full-stack-engineer-3-months-contract?utm_source=api,software engineer
-himalayas,Lead Embedded Software Engineer,Curtiss-Wright Corporation,United States,2027-01-01,True,https://himalayas.app/companies/curtiss-wright-corporation/jobs/lead-embedded-software-engineer?utm_source=api,software engineer
-himalayas,Développeur Full Stack,Harris,Canada,2027-01-01,True,https://himalayas.app/companies/harris/jobs/developpeur-full-stack?utm_source=api,software engineer
-himalayas,"EverHealth - Staff Software Engineer (Remote, US)",EverCommerce,United States,2027-01-01,True,https://himalayas.app/companies/evercommerce/jobs/everhealth-staff-software-engineer-remote-us?utm_source=api,software engineer
-himalayas,Forward Deployed Engineer,S&P Global,United States,2027-01-01,True,https://himalayas.app/companies/s-p-global/jobs/forward-deployed-engineer?utm_source=api,software engineer
-himalayas,Website Tester (Freelance),Vivistock,Remote (worldwide),2027-01-01,True,https://himalayas.app/companies/vivistock/jobs/website-tester-freelance?utm_source=api,software engineer
-himalayas,Implementation Engineer Team Lead,Navina,United States,2027-01-01,True,https://himalayas.app/companies/navina/jobs/implementation-engineer-team-lead?utm_source=api,software engineer
-himalayas,Forward Deployed Engineer Intern (FDE),Avary.ai,United States,2027-01-01,True,https://himalayas.app/companies/avary-ai/jobs/forward-deployed-engineer-intern-fde?utm_source=api,software engineer
-himalayas,Product Engineer - AI Stockbroking,Bjak,China,2027-01-01,True,https://himalayas.app/companies/bjak/jobs/product-engineer-ai-stockbroking-9374255864?utm_source=api,software engineer
-himalayas,Lead Software Engineer,Bjak,Spain,2027-01-01,True,https://himalayas.app/companies/bjak/jobs/lead-software-engineer-443377959?utm_source=api,software engineer
-himalayas,Technical Lead,Bjak,Sweden,2027-01-01,True,https://himalayas.app/companies/bjak/jobs/technical-lead-5000837390?utm_source=api,software engineer
-himalayas,Associate Scientific Software Engineer,The Jackson Laboratory,United States,2027-01-01,True,https://himalayas.app/companies/the-jackson-laboratory/jobs/associate-scientific-software-engineer?utm_source=api,software engineer
-himalayas,Staff Software Engineer,Bjak,Australia,2027-01-01,True,https://himalayas.app/companies/bjak/jobs/staff-software-engineer-569441639?utm_source=api,software engineer
-himalayas,Principal Software Engineer,Bjak,Sweden,2027-01-01,True,https://himalayas.app/companies/bjak/jobs/principal-software-engineer-228659235?utm_source=api,software developer
-himalayas,Frontend Engineer (UK),Bjak,United Kingdom,2027-01-01,True,https://himalayas.app/companies/bjak/jobs/frontend-engineer-uk?utm_source=api,frontend developer
-himalayas,Product Engineer - AI Finance,Bjak,Indonesia,2027-01-01,True,https://himalayas.app/companies/bjak/jobs/product-engineer-ai-finance-8260227295?utm_source=api,backend developer
-himalayas,Software Engineer,CapX,"Canada, United States",2027-01-01,True,https://himalayas.app/companies/capx/jobs/software-engineer?utm_source=api,full stack developer
-himalayas,Product Engineer - AI Neobank,Bjak,Indonesia,2027-01-01,True,https://himalayas.app/companies/bjak/jobs/product-engineer-ai-neobank-8758805770?utm_source=api,mobile developer
-himalayas,G&A Finance - Sr. Analyst,Agilent Technologies,United States,2027-01-01,True,https://himalayas.app/companies/agilent-technologies/jobs/g-a-finance-sr-analyst?utm_source=api,data analyst
-himalayas,"Analyst, Business (ROPS)",DaVita Kidney Care,United States,2027-01-01,True,https://himalayas.app/companies/davita-kidney-care/jobs/analyst-business-rops?utm_source=api,data analyst
-himalayas,Pessoa Analista de Atendimento a Titulares (LGPD),BigDataCorp,Brazil,2027-01-01,True,https://himalayas.app/companies/bigdatacorp/jobs/pessoa-analista-de-atendimento-a-titulares-lgpd?utm_source=api,data analyst
-himalayas,"Senior Analyst, Network Optimization",EXOL,United States,2027-01-01,True,https://himalayas.app/companies/exol/jobs/senior-analyst-network-optimization?utm_source=api,data analyst
-himalayas,Sales Operations Specialist,HSP Group,India,2027-01-01,True,https://himalayas.app/companies/hsp-group/jobs/sales-operations-specialist?utm_source=api,data analyst
-himalayas,"Senior Principal Analyst, AI Cybersecurity, Remote United States",Gartner,United States,2027-01-01,True,https://himalayas.app/companies/gartner/jobs/senior-principal-analyst-ai-cybersecurity-remote-united-states?utm_source=api,data analyst
-himalayas,Financial Analyst-AHN,Highmark Health,United States,2027-01-01,True,https://himalayas.app/companies/highmark-health/jobs/financial-analyst-ahn?utm_source=api,data analyst
-himalayas,Senior Analyst - Beaker,Nordic Global,United States,2027-01-01,True,https://himalayas.app/companies/nordic-global/jobs/senior-analyst-beaker?utm_source=api,data analyst
-himalayas,Analyst,Phelps Health,United States,2027-01-01,True,https://himalayas.app/companies/phelps-health/jobs/analyst?utm_source=api,data analyst
-himalayas,Data Analyst,Pavebank,Georgia,2027-01-01,True,https://himalayas.app/companies/pavebank/jobs/data-analyst?utm_source=api,data analyst
-himalayas,"Senior Systems Analyst, SaaS Solutions",GoHealth Urgent Care,United States,2027-01-01,True,https://himalayas.app/companies/gohealth-urgent-care/jobs/senior-systems-analyst-saas-solutions?utm_source=api,data analyst
-himalayas,Data Scientist,Clera,United States,2027-01-01,True,https://himalayas.app/companies/clera/jobs/data-scientist-9360640446?utm_source=api,data analyst
-himalayas,QC/Sr Investigator,Matrix Global,India,2027-01-01,True,https://himalayas.app/companies/matrix-global/jobs/qc-sr-investigator?utm_source=api,data analyst
-himalayas,Ecommerce Operations Analyst,The Global Talent Co.,"Argentina, Brazil, Chile, Colombia, Mexico, Peru",2027-01-01,True,https://himalayas.app/companies/the-global-talent-co/jobs/ecommerce-operations-analyst?utm_source=api,data analyst
-himalayas,Channel Partner Analyst,bswift,United States,2027-01-01,True,https://himalayas.app/companies/bswift/jobs/channel-partner-analyst?utm_source=api,data analyst
-himalayas,Quality Assurance Specialist (Public Health),General Dynamics Information Technology,United States,2027-01-01,True,https://himalayas.app/companies/general-dynamics-information-technology/jobs/quality-assurance-specialist-public-health?utm_source=api,data analyst
-himalayas,Pessoa Analista de Dados Júnior,All Set,Brazil,2027-01-01,True,https://himalayas.app/companies/all-set/jobs/pessoa-analista-de-dados-junior?utm_source=api,data analyst
-himalayas,Staff Data Scientist (growth-stage startup),Jerry,United States,2027-01-01,True,https://himalayas.app/companies/jerry/jobs/staff-data-scientist-growth-stage-startup-9643550341?utm_source=api,data analyst
-himalayas,AI/ML Engineer II,Astreya,India,2027-01-01,True,https://himalayas.app/companies/astreya/jobs/ai-ml-engineer-ii?utm_source=api,data scientist
-himalayas,Lead AI Back-End Engineer,Newfold Digital,Canada,2027-01-01,True,https://himalayas.app/companies/newfold-digital/jobs/lead-ai-back-end-engineer?utm_source=api,devops engineer
-himalayas,Ingeniero de Soluciones - Preventa,OnTarget Communications,Spain,2027-01-01,True,https://himalayas.app/companies/ontarget-communications/jobs/ingeniero-de-soluciones-preventa?utm_source=api,devops engineer
-himalayas,Data System Engineer III,Franciscan Health,United States,2027-01-01,True,https://himalayas.app/companies/franciscan-health/jobs/data-system-engineer-iii?utm_source=api,devops engineer
-himalayas,"Senior Software Engineer, Metering & Billing",Kong,Hungary,2027-01-01,True,https://himalayas.app/companies/kong/jobs/senior-software-engineer-metering-billing-3802085206?utm_source=api,devops engineer
-himalayas,"SOLUTIONS ANALYST, CLEARINGHOUSE (3615)",OCHIN,United States,2027-01-01,True,https://himalayas.app/companies/ochin/jobs/solutions-analyst-clearinghouse-3615?utm_source=api,IT support
-himalayas,Senior Technical Support Engineer - Cortex XDR,Palo Alto Networks,Poland,2027-01-01,True,https://himalayas.app/companies/palo-alto-networks/jobs/senior-technical-support-engineer-cortex-xdr?utm_source=api,IT support
-himalayas,Customer Service Representative,Touch Support,Armenia,2027-01-01,True,https://himalayas.app/companies/touch-support/jobs/customer-service-representative-693747629?utm_source=api,IT support
-himalayas,Junior IT Support Specialist,Touch Support,Armenia,2027-01-01,True,https://himalayas.app/companies/touch-support/jobs/junior-it-support-specialist-7601459765?utm_source=api,IT support
-himalayas,Endpoint & Systems Engineer,Lithia & Driveway,United States,2027-01-01,True,https://himalayas.app/companies/lithia-driveway/jobs/endpoint-systems-engineer?utm_source=api,IT support
-himalayas,"Sr. Product Manager, IT Digital & eCommerce",Envista,Canada,2027-01-01,True,https://himalayas.app/companies/envista/jobs/sr-product-manager-it-digital-ecommerce?utm_source=api,IT support
-himalayas,TECH314: Member Tech Support,JerseySTEM,United States,2027-01-01,True,https://himalayas.app/companies/jerseystem/jobs/tech314-member-tech-support?utm_source=api,IT support
-himalayas,Tier 2 Customer Support Specialist,DecisionPoint Corporation,United States,2027-01-01,True,https://himalayas.app/companies/decisionpoint-corporation/jobs/tier-2-customer-support-specialist?utm_source=api,IT support
-himalayas,Microsoft Dynamics 365 Support Analyst,SyBridge Technologies,"India, Pakistan",2027-01-01,True,https://himalayas.app/companies/sybridge-technologies/jobs/microsoft-dynamics-365-support-analyst?utm_source=api,IT support
-himalayas,Practicante Profesional de Soporte Service Desk N1 / Remoto,CANVIA,Peru,2027-01-01,True,https://himalayas.app/companies/canvia/jobs/practicante-profesional-de-soporte-service-desk-n1-remoto?utm_source=api,IT support
-himalayas,IT Support Technician - Remote,The IMA Group,United States,2027-01-01,True,https://himalayas.app/companies/the-ima-group/jobs/it-support-technician-remote?utm_source=api,IT support
-himalayas,Systems Engineer II (Mexico),DYOPATH,Mexico,2026-12-31,True,https://himalayas.app/companies/dyopath/jobs/systems-engineer-ii-mexico?utm_source=api,IT support
-himalayas,"Enterprise Client Ptr, Media & Dig Solutions",Cars.com,United States,2027-01-01,True,https://himalayas.app/companies/cars-com/jobs/enterprise-client-ptr-media-dig-solutions?utm_source=api,product manager
-himalayas,Product Portfolio Manager – Group Benefits Administration,TELUS,United States,2027-01-01,True,https://himalayas.app/companies/telus/jobs/product-portfolio-manager-group-benefits-administration?utm_source=api,product manager
-himalayas,(Senior) Manager Quality Management Medical Devices & Combination Products (m/f/,Fresenius Group,Spain,2027-01-01,True,https://himalayas.app/companies/fresenius-group/jobs/senior-manager-quality-management-medical-devices-combination-products-m-f?utm_source=api,product manager
-himalayas,Manager- Demand Generation,BrowserStack,India,2027-01-01,True,https://himalayas.app/companies/browserstack/jobs/manager-demand-generation?utm_source=api,product manager
-himalayas,GEO Platform Owner – Tunnel & Rail Products,Topcon Positioning Systems,Italy,2027-01-01,True,https://himalayas.app/companies/topcon-positioning-systems/jobs/geo-platform-owner-tunnel-rail-products?utm_source=api,product manager
-himalayas,"Product Marketing Manager, Interventional Oncology (Medical Device experience re",Sirtex,United States,2027-01-01,True,https://himalayas.app/companies/sirtex/jobs/product-marketing-manager-interventional-oncology-medical-device-experience-re?utm_source=api,product manager
-himalayas,"Lifecycle Marketing Manager , SMS, Account Manager & In-Product",Newfold Digital,United States,2027-01-01,True,https://himalayas.app/companies/newfold-digital/jobs/lifecycle-marketing-manager-sms-account-manager-in-product?utm_source=api,product manager
-himalayas,Account Manager,Zivian Health,United States,2027-01-01,True,https://himalayas.app/companies/zivian-health/jobs/account-manager?utm_source=api,product manager
-himalayas,Senior Customer Success Manager - Federal Civilian Agency,Rise8,United States,2027-01-01,True,https://himalayas.app/companies/rise8/jobs/senior-customer-success-manager-federal-civilian-agency?utm_source=api,product manager
-himalayas,"Staff Applied AI Scientist (Remote, US)",CenturyLink,United States,2027-01-01,True,https://himalayas.app/companies/centurylink/jobs/staff-applied-ai-scientist-remote-us?utm_source=api,product manager
-himalayas,Senior Staff Product Manager,GE Vernova,United Kingdom,2027-01-01,True,https://himalayas.app/companies/ge-vernova/jobs/senior-staff-product-manager?utm_source=api,product manager
-himalayas,Sr Services Manager - Field Svc & Technical Advising,GE Vernova,United States,2027-01-01,True,https://himalayas.app/companies/ge-vernova/jobs/sr-services-manager-field-svc-technical-advising?utm_source=api,product manager
-himalayas,Lead Digital Product Delivery Manager,Voya Financial,United States,2027-01-01,True,https://himalayas.app/companies/voya-financial/jobs/lead-digital-product-delivery-manager?utm_source=api,product manager
-himalayas,Product Owner,Jobsity,"Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",2027-01-01,True,https://himalayas.app/companies/jobsity/jobs/product-owner?utm_source=api,product manager
-himalayas,"Senior Marketing Manager, Customer Informatics – North America",QuidelOrtho,United States,2027-01-01,True,https://himalayas.app/companies/quidelortho/jobs/senior-marketing-manager-customer-informatics-north-america?utm_source=api,product manager
-himalayas,Sr. Product Manager – Industrial Circuit Protection –Medium Voltage Fuses,Littelfuse,United States,2027-01-01,True,https://himalayas.app/companies/littelfuse/jobs/sr-product-manager-industrial-circuit-protection-medium-voltage-fuses?utm_source=api,product manager
-himalayas,"Director, Global Commercial Strategy & Launch Planning",Viatris,Switzerland,2027-01-01,True,https://himalayas.app/companies/viatris/jobs/director-global-commercial-strategy-launch-planning?utm_source=api,product manager
-himalayas,"Manager, PMO - Software Programs (Medical Device R&D)",Haemonetics,United States,2027-01-01,True,https://himalayas.app/companies/haemonetics/jobs/manager-pmo-software-programs-medical-device-r-d?utm_source=api,product manager
-himalayas,Creative Project Manager (Temporary),HH Global,United States,2027-01-01,True,https://himalayas.app/companies/hh-global/jobs/creative-project-manager-temporary?utm_source=api,product manager
-himalayas,"UI/UX, Graphic and Brand Designer",G2i Inc.,"Canada, United States",2027-01-01,True,https://himalayas.app/companies/g2i-inc/jobs/ui-ux-graphic-and-brand-designer?utm_source=api,graphic designer
-himalayas,Ecommerce Optimization & Content Specialist,Tenengroup Ltd.,Hungary,2027-01-01,True,https://himalayas.app/companies/tenengroup-ltd/jobs/ecommerce-optimization-content-specialist?utm_source=api,UI UX designer
-himalayas,UX Designer (HCMC),Second Talent,Vietnam,2027-01-01,True,https://himalayas.app/companies/second-talent/jobs/ux-designer-hcmc?utm_source=api,UI UX designer
-himalayas,AI UX/UI Designer,Somnio Software,"Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",2027-01-01,True,https://himalayas.app/companies/somnio-software/jobs/ai-ux-ui-designer?utm_source=api,UI UX designer
-himalayas,E-EFMP UI/UX Designer,DecisionPoint Corporation,United States,2027-01-01,True,https://himalayas.app/companies/decisionpoint-corporation/jobs/e-efmp-ui-ux-designer?utm_source=api,UI UX designer
-himalayas,Product Designer,MJV INNOVATION,Brazil,2027-01-01,True,https://himalayas.app/companies/mjv-innovation/jobs/product-designer?utm_source=api,UI UX designer
-himalayas,Senior UX Designer,Precision Medicine Group,India,2027-01-01,True,https://himalayas.app/companies/precision-medicine-group/jobs/senior-ux-designer?utm_source=api,product designer
-himalayas,"3D Artist and CAD Designer, Mac",G2i Inc.,"Canada, United States",2027-01-01,True,https://himalayas.app/companies/g2i-inc/jobs/3d-artist-and-cad-designer-mac?utm_source=api,product designer
-himalayas,Senior UX Designer,Precision AQ,India,2026-12-31,True,https://himalayas.app/companies/precision-aq/jobs/senior-ux-designer?utm_source=api,product designer
-himalayas,Video Editor and Producer,G2i Inc.,"Canada, United States",2027-01-01,True,https://himalayas.app/companies/g2i-inc/jobs/video-editor-and-producer?utm_source=api,video editor
-himalayas,Classavo Student Videographer ’27,Classavo,United States,2027-01-01,True,https://himalayas.app/companies/classavo/jobs/classavo-student-videographer-27?utm_source=api,video editor
-himalayas,Creative Strategist & Editor,Snap Supplements,United States,2026-12-31,True,https://himalayas.app/companies/snap-supplements/jobs/creative-strategist-editor?utm_source=api,video editor
-himalayas,Director of Content Creator Sponsorships,Money,United States,2027-01-01,True,https://himalayas.app/companies/money/jobs/director-of-content-creator-sponsorships?utm_source=api,content creator
-himalayas,In-House Creator,Pigment,Remote (worldwide),2027-01-01,True,https://himalayas.app/companies/pigment-is/jobs/in-house-creator?utm_source=api,content creator
-himalayas,Werkstudent:in Marketing & Content (m/w/d),docunest,Germany,2027-01-01,True,https://himalayas.app/companies/docunest/jobs/werkstudent-in-marketing-content-m-w-d?utm_source=api,content creator
-himalayas,"Account Director, Sports & Entertainment (US, Fully Remote, ET Hours)",Kyra,United States,2027-01-01,True,https://himalayas.app/companies/kyra/jobs/account-director-sports-entertainment-us-fully-remote-et-hours?utm_source=api,content creator
-himalayas,Organic Social Media Manager - Contract,Devoted Health,United States,2027-01-01,True,https://himalayas.app/companies/devoted-health/jobs/organic-social-media-manager-contract?utm_source=api,content creator
-himalayas,Promo Writer,PocketFM,Brazil,2027-01-01,True,https://himalayas.app/companies/pocketfm/jobs/promo-writer?utm_source=api,copywriter
-himalayas,Senior Copywriter,FINN Partners,United States,2027-01-01,True,https://himalayas.app/companies/finn-partners/jobs/senior-copywriter?utm_source=api,copywriter
-himalayas,Copywriter,Bjak,Malaysia,2027-01-01,True,https://himalayas.app/companies/bjak/jobs/copywriter?utm_source=api,copywriter
-himalayas,Writer,BASIC Studios,United States,2027-01-01,True,https://himalayas.app/companies/basic-studios/jobs/writer?utm_source=api,copywriter
-himalayas,"Senior Conversion Copywriter, Growth",Jerry,"Canada, United States",2027-01-01,True,https://himalayas.app/companies/jerry/jobs/senior-conversion-copywriter-growth-281023204?utm_source=api,copywriter
-himalayas,Growth Copywriter,Jerry,"Canada, United States",2027-01-01,True,https://himalayas.app/companies/jerry/jobs/growth-copywriter-6210152903?utm_source=api,copywriter
+indeed,Software Engineer,RecordR,"Remote, USA",2027-01-02,True,https://www.indeed.com/viewjob?jk=4f9f9b75d4187afa,software engineer
+indeed,Software Engineer,WeFi Technology Group,"Greenwood Village, CO, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=b81db9ad1b1ba6e1,software engineer
+indeed,Software Engineer,Cisco,"Milpitas, CA, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=76513d7b8084fde2,software engineer
+indeed,"Programmer, Level I",SDLC corp,"Largo, MD, USA",2027-01-02,True,https://www.indeed.com/viewjob?jk=185f84c8fed632e5,software engineer
+indeed,Senior Software Engineer,BRIGHTPEERS,"Glendale, AZ, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=d59ae495235ed050,software engineer
+indeed,"Software Engineer – Developer Productivity, Terraform & AWS",MaxIT Consulting - Max Corporate Group,"San Francisco, CA, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=e04f48c0cf6debfe,software engineer
+indeed,Sr Lead Software Engineer,JPMorganChase,"Jersey City, NJ, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=12e1e76826e7b8ac,software engineer
+indeed,Software Developer,Broadcastwell,"Remote, USA",2027-01-01,True,https://www.indeed.com/viewjob?jk=1449fc3a54372062,software engineer
+indeed,Software Engineer,Control Service Company,"Lee's Summit, MO, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=1cce61c543c9234e,software engineer
+indeed,Software Engineer,Cherokee Federal,"Tulsa, OK, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=fc2e9259e3756e55,software engineer
+indeed,Junior Software Developer,Digiziva LLC,"Jackson, MS, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=1010461986977518,software engineer
+indeed,Software Engineer,Tech Lockdown,"Littleton, CO, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=bc8ab92c3e79a6b8,software engineer
+indeed,Senior Frontend Developer,The Publishing Desk,"Los Angeles, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=293fb4ba649e2607,software engineer
+indeed,Software Developer - C++,DIVERSIFIED TECHNOLOGY,"Bloomsburg, PA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=673ed0714cb8e7fe,software engineer
+indeed,Senior Software Engineer,Wide Merchant Group,"Los Angeles, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=2ac83f4f22bdc503,software engineer
+indeed,Wordpress Engineer,Golden Rose Employment Agency Inc,"Brooklyn, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=b5f41f4ee5af86b7,software engineer
+indeed,Web UI Developer,The Signworks of America Inc,"Hayward, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=37616a5170aea3f0,software engineer
+indeed,UI Developer,The Signworks of America Inc,"Hayward, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=3852c5d62f0f0530,software engineer
+indeed,Junior ServiceNow Developer,Elite Permanent makeup,"Los Angeles, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=af42b8265d784d06,software engineer
+indeed,Senior Web Developer,"Frey Design Group, Inc.","Roselle, IL, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=5a0a98bd13bf215f,software engineer
+indeed,Software Engineer,"Gripfire, Inc.","Annapolis Junction, MD, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=d36d318acc37f915,software engineer
+indeed,Founding Engineer,CLERA,"New York, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=ac56dd11539243a5,software engineer
+indeed,Software Lead,CLERA,"San Francisco, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=8961621558b2618d,software engineer
+indeed,"Software Development Engineer, Textract Engineering",Amazon Web Services,"Bellevue, WA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=f775fee8c6d0194b,software engineer
+indeed,"Senior Software Engineer, Growth Engineering",Workiva,"Remote, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=5ad47e0194a6c273,software engineer
+indeed,"Full- Stack Software Developer, Core Product Dashboard",Cisco,"Ottawa, ON, Canada",2027-01-02,False,https://ca.indeed.com/viewjob?jk=af7105dfacf594b1,software engineer
+indeed,Chocolatier / Vegan Chocolate Product Developer (Contract),Dream Slice,"Metro Vancouver Regional District, BC, Canada",2027-01-02,True,https://ca.indeed.com/viewjob?jk=153e7289ac169f05,software engineer
+indeed,CNC Machinist/Programmer Operator,Superior Tool and Mold,"Oldcastle, ON, Canada",2027-01-02,False,https://ca.indeed.com/viewjob?jk=4db9624c5990e3a1,software engineer
+indeed,Software Developer,SafetyMindz Digital,"Burnaby, BC, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=45b4b8fae59575de,software engineer
+indeed,Senior Software Developer (Contract),NEXTECHGEN Ltd.,"Toronto, ON, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=a0fa6afa8889073a,software engineer
+indeed,Senior Machine Learning Engineer - Applied AI & LLMs (x/f/m) at a client company in Paris.,Kyrolane,"Remote, Canada",2027-01-01,True,https://ca.indeed.com/viewjob?jk=90666cd35107dd19,software engineer
+indeed,Coding and AI Teacher,Leap Learning Centre,"Brampton, ON, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=012519e4653c0ab8,software engineer
+indeed,"Professional Engineering, Flight Control Laws (CLaws) Design, Development and Analysis",Bombardier,"Dorval, QC, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=c8ae798322220520,software engineer
+indeed,"Senior Software Engineer, Data Platform",Ikevora,"München, BY, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=2f7616d664efdab1,software engineer
+indeed,SAP Solution Manager / Cloud ALM Consultant (m/w/d),Galileo Group AG,"München, BY, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=fba1cefb59664ec7,software engineer
+indeed,Software Development Engineer (m/f/d),Fujitsu,Germany,2027-01-01,False,https://de.indeed.com/viewjob?jk=4ac3e7052305992e,software engineer
+indeed,Three.js Developer,Vertical 3D Tech,"Remote, India",2027-01-02,True,https://in.indeed.com/viewjob?jk=8ec31a90cf635c17,software engineer
+indeed,Cloud Data Engineer,Quantmatrix AI Solutions,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=323bd60839959396,software engineer
+indeed,Online Course Developer (Video Editing & Platform Setup),Blueprint immigration,"Remote, India",2027-01-02,True,https://in.indeed.com/viewjob?jk=f5c1f96dbbe90a55,software engineer
+indeed,Senior Software Developer,MTK IT Service,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=92fe5c008f945255,software engineer
+indeed,Full Stack Developer,Applause IT Solutions,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=11e417532f99de2f,software engineer
+indeed,AI/ML Developer,Bharat Agrolink,"MP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=cccc4fa41f1b6c33,software engineer
+indeed,Junior Web Developer (Core PHP),Adweb Technology Pvt Ltd,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=7000d8a575cc140c,software engineer
+indeed,Senior Salesforce Developer / Consultant,Humppl,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=2c2bbaf1518f670f,software engineer
+indeed,Odoo Developer,Cameo Corporate Services Limited,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=2afefbc3819c6aec,software engineer
+indeed,QA Automation Engineer - Onsite,VMax Wellness,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=ee90f046445c0717,software engineer
+indeed,DevOps Engineer,Sterna Security Devices Pvt Ltd,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=6282b6405b419932,software engineer
+indeed,Technical Lead – Software Engineering,Aethryn,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=85a17ce789190325,software engineer
+indeed,Mobile Application Developer,Swachalit Business Solutions Pvt. Ltd.,"WB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=414f0efc4e2fce64,software engineer
+indeed,Frappe + ERP Next Developer,ARB ACCESSORIES PVT LTD,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=9d67e260bb61f39e,software engineer
+indeed,Senior Full Stack Software Engineer,Aethryn,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=af7d3fea2cffb2c3,software engineer
+indeed,Full Stack Developer Internship,Beleaf Technologies,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=cb2bd8931bfeeec9,software engineer
+indeed,Flutter Developer (3-5 years ),World IT Dimensional Solutions,"UL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=094799c900ffe39a,software engineer
+indeed,Software Test Engineer,DGkul Academy,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=e11aab51db82afa7,software engineer
+indeed,Cloud and DevOps Engineer,Broadcastwell,"Remote, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=4bd3852b6250671d,software engineer
+indeed,Front End Developer,VBA Technologies,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=c4890911fcf0217b,software engineer
+indeed,Java Developer,Infosys,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=393995681e83a6ba,software engineer
+indeed,Java Fullstack Developer,Infosys,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=e5d01eab43909de0,software engineer
+indeed,Avaya NICE CXone Developer,Infosys,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=f84e08978bbb9317,software engineer
+indeed,Mainframe Developer,Infosys,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=756944f3bc003598,software engineer
+indeed,Intermediate Software Engineer,Developer Hut,"Durban, ZN, South Africa",2027-01-01,False,https://za.indeed.com/viewjob?jk=1807c9cb6f1c1575,software engineer
+indeed,Senior Software Engineer,Developer Hut,"Durban, ZN, South Africa",2027-01-01,False,https://za.indeed.com/viewjob?jk=439c24c283a2b654,software engineer
+linkedin,Software Engineer I,Rocket,"Detroit, MI, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4442893738,software developer
+linkedin,"Software Engineer I, Backend",Affirm,"Atlanta, GA, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4500530915,software developer
+linkedin,Software Engineer III - Asset & Wealth Management Tech | Know Your Client,JPMorganChase,"Jersey City, NJ, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4483021959,software developer
+linkedin,"Software Engineer II, Backend",Affirm,"Las Vegas, NV, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4500541352,software developer
+linkedin,"Senior Software Engineer, Fullstack (Healthcare)",CLEAR,"New York, NY, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4431765145,software developer
+linkedin,Senior Software Engineer (Onsite),Raytheon,"Aurora, CO, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4492776873,software developer
+linkedin,Senior Python Software Developer (Onsite),Raytheon,"Aurora, CO, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4492061521,software developer
+linkedin,Software Development Engineer II - C# .NET,GM Financial,"Irving, TX, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4492115747,software developer
+linkedin,On-Device AI Developer (Software Engineer),Lenovo,"Morrisville, NC, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4484157429,software developer
+linkedin,Senior/Software Engineer II - Backend,Microsoft,"Redmond, WA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4439554560,software developer
+indeed,IT Business Analyst / Developer (Manufacturing Systems),"EVERBRITE, LLC","Greenfield, WI, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=033f0923b8b6b050,software developer
+indeed,Senior Software Developer,Systech Federal,"Tysons, VA, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=3066a42ac90f0798,software developer
+indeed,Shopify Website Developer & E-Commerce Merchandising,Victorious Boutique,"Wimberley, TX, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=3aed0164087668a3,software developer
+indeed,Principal Software Engineer,Microsoft,"Redmond, WA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=78ad0f1ff306fc31,software developer
+indeed,Senior Software Engineer,Caddis Solutions,"Annapolis Junction, MD, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=6d988338d9db7458,software developer
+indeed,Senior Full Stack and AI Developer,Nornament Designers Pvt Ltd,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=661125bf1a3fe364,software developer
+indeed,WordPress Web Developer,Flymedia IT Technology Ludhiana,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=5c5b0febdea3353e,software developer
+indeed,Golang Developer,StockWiz Technologies,"RJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=cbb1afd1fe7cacd1,software developer
+indeed,React Native Developer,Flymedia IT Technology Ludhiana,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=a0899af10c8a4022,software developer
+indeed,Full Stack Developer Intern,Tred+,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=be930dbec086f421,software developer
+indeed,MERN Stack Developer,Efox Technologies Private Limited,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=549ad3f643cf0e24,software developer
+indeed,Blliy AI - Internship Opportunity: Software Programmer,WOLK Inc.,"MP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=d7d5fca1934a3768,software developer
+indeed,Junior PHP Developer,VHIT Web Solutions LLP,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=024f23db89cd6ccf,software developer
+indeed,React Native Developer,Green Web Software Development Pvt. Ltd.,"MP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=14fbcd86efb88957,software developer
+indeed,Dot Net Developer,Metafic,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=521d8fc3122bd925,software developer
+indeed,Trainee - Full Stack .Net Developer,SECTONA Technologies,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=48517ba741ac3ca0,software developer
+linkedin,"Senior Software Engineer, Frontend",Otter.ai,"Mountain View, CA, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4476900767,frontend developer
+linkedin,Front-End Developer,AssetMark,"Austin, TX, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4492458767,frontend developer
+linkedin,Frontend Developer,Bux,"San Mateo, CA, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4507116604,frontend developer
+linkedin,Frontend Engineer,Evlo AI,"Denver, CO, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4507100510,frontend developer
+linkedin,"Senior Software Engineer, Front End (Customer Experience)",Scout Motors Inc.,"San Ramon, CA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4498759796,frontend developer
+linkedin,"Senior Software Engineer, Frontend",Brex,"San Francisco, CA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4468307076,frontend developer
+indeed,Freelance Web Designer & Developer,Kiddos Magazine,"Village of Palmetto Bay, FL, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=936a4a75d4e62c19,frontend developer
+indeed,"Member of Technical Staff, Design Engineer",CLERA,"New York, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=bd6175bad5832046,frontend developer
+indeed,Shopify Developer,jobmatchmaker consultancy,"MP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=f96d63137fbb3c6a,frontend developer
+indeed,Shopify Developer,Worldites International,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=ab7d7d586c7ad13b,frontend developer
+indeed,WordPress Developer,Flymedia Technology | Ludhiana,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=6d154692ce60eaea,frontend developer
+indeed,Lead Software Engineer - iOS - Front end developer,Société Générale,India,2027-01-02,False,https://in.indeed.com/viewjob?jk=7f8c3cb024c553a6,frontend developer
+indeed,Lead Software Engineer - Android - Front end developer,Société Générale,India,2027-01-02,False,https://in.indeed.com/viewjob?jk=a8abea7b4f4cdd09,frontend developer
+indeed,Lead Software Engineer - Angular - Front end developer,Société Générale,India,2027-01-01,False,https://in.indeed.com/viewjob?jk=9e62435f5ec77a89,frontend developer
+indeed,".NET / FileNet Programmer, Level II",SDLC corp,"Largo, MD, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=bed6fe514d013492,backend developer
+indeed,Senior Application Developer,Essex Property Trust,"Irvine, CA, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=c6a656bc79ae4dc8,backend developer
+indeed,Senior Software Developer - Corporate Services (Kansas City),Burns & McDonnell,"Kansas City, MO, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=ab2dc5a68c459ccf,backend developer
+indeed,Senior Software Developer - Environmental Services,Burns & McDonnell,"Kansas City, MO, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=5a40e7281abb95d8,backend developer
+indeed,Software Engineer Level 5,"Base-2 Solutions, LLC","Norfolk, VA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=adee419c859b53f4,backend developer
+indeed,Senior DevOps Software Engineer,"Base-2 Solutions, LLC","Bethesda, MD, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=2a4f3a6c59d7e86b,backend developer
+indeed,python developer,kajal consultancy,"RJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=d70a05595621c7b7,backend developer
+indeed,Java - React - Flutter - Dart Intern,SSTPath,"Remote, India",2027-01-02,True,https://in.indeed.com/viewjob?jk=36e629a922b677cd,backend developer
+indeed,Senior PHP Developer,ABS GROUP,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=fa0de940c091e70d,backend developer
+indeed,Team Lead,Sparkle Digital Solutions Private Limited,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=96998ee46c7124b9,backend developer
+indeed,Lead Software Engineer-Java Backend / Full Stack Engineering,JPMorganChase,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=f5ac01e3557e613e,backend developer
+indeed,Forgerock developer,Infosys,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=bdd83f24140d57a2,backend developer
+indeed,AWS and Devops,Infosys,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=6a9142d1904374df,backend developer
+indeed,Project Manager - B2B E-Commerce & Erp,ARB ACCESSORIES PVT LTD,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=3de0a810e8bbc056,full stack developer
+indeed,Senior MERN Stack Developer / Team Lead,SheenAI,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=18d521c99e877513,full stack developer
+indeed,Project Manager – B2B CRM Software (SaaS),Ogera Ventures,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=1373cbfab60c47d0,full stack developer
+indeed,Application Support Engineer - Python & SQL,Web3things Technology,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=08ea808c8573430b,full stack developer
+indeed,"Full Stack Modernization Engineer (.NET, React & Cloud)",Kyndryl,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=4ef336cbb6138ead,full stack developer
+indeed,Senior Python Application Developer - Assistant Vice President,Citi,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=713b5c5a842da24d,full stack developer
+indeed,Principal Software Engineer,Solera,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=7be2e53f596de98c,full stack developer
+indeed,Full Stack Engineer Developer,Zensar Technologies,India,2027-01-01,False,https://in.indeed.com/viewjob?jk=15c894ecad8dbbba,full stack developer
+indeed,Flutter Developer (Android & iOS),VK DESIGN AND TECHNOLOGIES,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=70872b64d076a097,mobile developer
+linkedin,"Data Analyst, OSD",Chicago Public Schools,"Chicago, IL, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4507131819,data analyst
+linkedin,"Data Analyst (San Antonio, TX)",GovCIO,"San Antonio, TX, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4485278952,data analyst
+linkedin,Data Analyst - ANA,Amway,"Ada, MI, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4474874798,data analyst
+linkedin,"Data Analyst, CX Insights",Johnson & Johnson MedTech,"Jacksonville, FL, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4501387601,data analyst
+linkedin,Data Analyst,Haystack,"New York, NY, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4506798151,data analyst
+linkedin,Sr. Data Analyst,Capital One,"Chicago, IL, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4476756216,data analyst
+linkedin,Data Analyst,IPRO,"Jericho, NY, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4499778256,data analyst
+linkedin,Business Data Analyst I,SCP Health,"Dallas, TX, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4499130076,data analyst
+linkedin,Data Analyst,Willow Wealth,"New York, NY, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4500853216,data analyst
+indeed,Business Intelligence Analyst,Union Street Media,"Burlington, VT, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=3172cd3dc0b98e81,data analyst
+indeed,Senior Business Analyst,Atlas RFID Solutions,"Birmingham, AL, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=8c036e1e2d24d7c0,data analyst
+indeed,Business Analyst,"Block Time Financial, Inc.","Delafield, WI, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=6c26d91775671237,data analyst
+indeed,Risk Analyst,WithCoverage,"New York, NY, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=37100587501f6281,data analyst
+indeed,AgTech Data & Crop Monitoring Specialist,Phenotype Analytics,"Las Vegas, NV, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=45a79592eba867f1,data analyst
+indeed,Business Analyst (DC Government),"Changing Technologies, Inc.","Washington, DC, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=bb4324ea7f75444d,data analyst
+indeed,HR Data Analyst,Brundage Management,"San Antonio, TX, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=5fa33f85c49af6a7,data analyst
+indeed,Junior Information Systems Consultant,SDLC corp,"Largo, MD, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=bab6941ed34f154d,data analyst
+indeed,Administrative Analyst,City of Sacramento,"Sacramento, CA, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=028510e66379da23,data analyst
+indeed,"Senior IT Business Analyst, CBAP – Agile Requirements & UAT",MaxIT Consulting - Max Corporate Group,"Lansing, MI, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=dd6e10eacfc1457e,data analyst
+indeed,"MES/MMIS Senior Business Analyst – CMS AoA, CBA & APD",MaxIT Consulting - Max Corporate Group,"Lansing, MI, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=881106b1106947c2,data analyst
+indeed,"Senior Analyst, Portfolio Management Analytics",Essex Property Trust,"Irvine, CA, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=d6198acbc4a5459f,data analyst
+indeed,Product Analyst,Civis Analytics,"Chicago, IL, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=af389eaae71b1dff,data analyst
+indeed,Data Analyst,NOCD,"Chicago, IL, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=457289c855eaba42,data analyst
+indeed,Project Analyst,Bridgehead IT,"Houston, TX, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=d19c51c119243b3e,data analyst
+indeed,Financial Analyst,Blocktech Brew,"New York, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=25a52d860979f540,data analyst
+indeed,Business Data Analyst,Sacramento County General Services,"Sacramento, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=14328545e9118c99,data analyst
+indeed,Data & Performance Analyst I,SCP Health,"Lafayette, LA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=2c0612efa8e69b91,data analyst
+indeed,Risk Management Analyst,"Route 66 Ventures, LLC","Alexandria, VA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=8313c4d27e64d1c4,data analyst
+indeed,Data Analyst Lead,Oshkosh Corporation,"Oshkosh, WI, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=9d34795e019bf0c0,data analyst
+indeed,Senior Business Analyst - AI Enablement,Oshkosh Defense,"Spartanburg, SC, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=bf81c503c4f2d4fe,data analyst
+indeed,Sr. JDE ERP Business Analyst,Oshkosh Defense,"Oshkosh, WI, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=9dbcad985c8000f1,data analyst
+indeed,Energy Markets Analyst,SSE PLC,"Perth, SCT, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=e521d360753a15c3,data analyst
+indeed,"Graduate Technical Business Analyst, Insurance Products, Birmingham, 2027",Acturis Ltd,"Birmingham, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=cd4340ff0bbbaf21,data analyst
+indeed,IT Business Analyst and System Designer,Avido Services Limited,"Brierley Hill, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=75637cf16017db5a,data analyst
+indeed,"Graduate Analyst, Global Customer Service",TS Imagine,"Montréal, QC, Canada",2027-01-02,False,https://ca.indeed.com/viewjob?jk=11d5a19280ba944e,data analyst
+indeed,Senior IT Business Analyst (m/f/d),Medi-Globe GmbH,"Rohrdorf, BY, Germany",2027-01-02,False,https://de.indeed.com/viewjob?jk=9ef030d990c9485a,data analyst
+indeed,Data Analyst,Sydney Cold Logistics,"Greenacre, NSW, Australia",2027-01-02,False,https://au.indeed.com/viewjob?jk=64959401ba61ac53,data analyst
+indeed,Data Science and Data Analytics Trainer,SAMYAK COMPUTER CLASSES,"MP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=b77376ac5ccd6093,data analyst
+indeed,Algorithmic Thinking and Data Analysis Intern,BARIFLO CYBERNETICS PRIVATE LIMITED,"OR, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=d9f4baab540c2033,data analyst
+indeed,Faculty Data Analysis,online learning,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=66570115029d7d6f,data analyst
+indeed,Credit Risk Analyst,LEHRY INSTRUMENTATION VALVES PVT LTD,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=013a1711948c9a27,data analyst
+indeed,Business Intelligence Associate,Bharathi Homes And Realtors Private Limited,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=c995e00e439db522,data analyst
+indeed,Lead Data Analyst,S&P Global,"TS, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=f3768540247ddc38,data analyst
+indeed,Machine Learning Engineer,BlockchainUnmasked,"Phoenix, AZ, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=813072c49b48941e,data scientist
+indeed,Senior Python & AI/ML Systems Engineer (Defense & Cyber R&D),"Virtual Parse Technologies, LLC","Remote, USA",2027-01-02,True,https://www.indeed.com/viewjob?jk=bf2348d8b5db1c20,data scientist
+indeed,"Member of Technical Staff, Applied AI",CLERA,"New York, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=c9d7cfd4290321c9,data scientist
+indeed,Data Scientist / Data Science Consultant – 1898 & Co.,Burns & McDonnell,"Kansas City, MO, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=dcb206171f190e76,data scientist
+indeed,AI Developer Integration VBP,Zel Technologies,"Virginia Beach, VA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=e44150f7beb3e128,data scientist
+indeed,Data Engineers & AI/ML Engineer (Multiple Levels) MD and VA locations,Embedded Alliance,"Gaithersburg, MD, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=2710a18ffa70ad56,data scientist
+indeed,Mid-Level Machine Learning Engineer – Multilingual NLP,Caddis Solutions,"Annapolis Junction, MD, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=dc413d9427fa0654,data scientist
+indeed,AI Engineer - 1898 & Co.,Burns & McDonnell,"Kansas City, MO, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=6c16f45fc0ec014b,data scientist
+indeed,Engineer - Data Science,JLG,"Frederick, MD, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=13e3a178bd5996db,data scientist
+indeed,Senior/Lead Health Data Scientist – Statistical Genetics,Optima Partners,"London, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=2f644fe222389175,data scientist
+indeed,AI Solutions Architect,Optima Partners,"London, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=b3dc0cd49786a5b1,data scientist
+indeed,AI/ML Engineer,Consult park,"BR, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=09d663bfea7285d8,data scientist
+indeed,Data Science Trainer,Cambridge Skills development,"KA, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=a1e6bc937330628b,data scientist
+indeed,Data Science Trainer – Teaching & Training Role,Datavalley India Pvt Ltd,"AP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=63bdbe587f64a919,data scientist
+indeed,AI/ML Engineer,Healthwatch Tele Diagnostic Pvt Ltd,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=c31c5cc52bdd9364,data scientist
+indeed,Information Technology/AI Automation,Pathika Metals Pvt Ltd,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=e4dfa9f29f614df4,data scientist
+indeed,Data Science Trainer,RLT EDZARO,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=2f11fe6bcd604aa1,data scientist
+indeed,Senior Machine Learning Engineer,Aethryn,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=0d47f2f38b56dda1,data scientist
+indeed,Senior Lead Data Scientist,GSK,"KA, India",2027-01-02,True,https://in.indeed.com/viewjob?jk=8593d592ac47169e,data scientist
+indeed,"AI,ML GEN AI Engineer",Infosys,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=aae2add0a3f657ef,data scientist
+indeed,"AI Automation Intern (n8n, Claude, AI Agents)",Eleven Technolab,"HR, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=52186544c0657855,data scientist
+indeed,"Senior Data Scientist – Python, SQL & AWS",Naveera Technology LLC,"TN, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=e5dfd61ab3b30ff2,data scientist
+indeed,Generative AI (GenAI) / RAG Developer,Infosys,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=35c6cf82be0629b6,data scientist
+indeed,DevOps Engineer (AWS & SQL),Equivant,"Remote, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=bf52d1dbdcd49163,devops engineer
+indeed,DevOps Software Engineer,"Base-2 Solutions, LLC","Bethesda, MD, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=5320063ddf78e2e2,devops engineer
+indeed,DevSecOps Engineer-Experienced,Pratt Miller,"New Hudson, MI, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=29100aa85d4c2c31,devops engineer
+indeed,IT Infrastructure/DevOps/ Engineer Trainee (January 2027),Bincom Dev Center,Nigeria,2027-01-02,False,https://ng.indeed.com/viewjob?jk=0d17e49a8795dcf7,devops engineer
+indeed,Platform Engineer,CLERA,"Berlin, BE, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=814c5c0e2b217bef,devops engineer
+indeed,Senior Platform Engineer,Aethryn,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=491d5c68c5eee2ed,devops engineer
+indeed,"Lead Healthomics, Full-Stack Development & DevOps Engineer",Kwatra Precision Cancer Institute and Research Centre,"DL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=807657145b67054e,devops engineer
+indeed,Devops Engineer,Infosys,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=518996add5b12561,devops engineer
+linkedin,IT Technician I,Perkins&Will,"Denver, CO, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4459011159,IT support
+linkedin,IT Support Specialist,Aligned Data Centers,"Plano, TX, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4484582220,IT support
+linkedin,Service Desk Analyst,Flexjet,"Quincy, MA, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4501381465,IT support
+linkedin,IT Support Tier I,PACS,"Salt Lake City, UT, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4501566246,IT support
+linkedin,Information Technology Support Specialist,Bodycote,"Dallas, TX, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4492470892,IT support
+linkedin,IT Technician,DLA Piper,Miami-Fort Lauderdale Area,2027-01-01,False,https://www.linkedin.com/jobs/view/4476793199,IT support
+linkedin,IT Service Desk Specialist,LB Foster,"Pittsburgh, PA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4507946752,IT support
+linkedin,LTG - IT Technician II,Lennar,"Irvine, CA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4501050834,IT support
+linkedin,"Help Desk Analyst (Full-time, Days)",Nicklaus Children's Health System,"Miami, FL, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4475150269,IT support
+linkedin,Desktop Support Engineer,AQR Capital Management,"Greenwich, CT, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4443572165,IT support
+indeed,IT Support Specialist,Viable Solutions,"Orlando, FL, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=4e39fb79e4eefedc,IT support
+indeed,Technical Support Specialist,Genexa,"Atlanta, GA, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=c151bd056509ac26,IT support
+indeed,Field Engineer / Hands & Feet / Data Centre Support Engineer,Apptad Inc,"Fargo, ND, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=1578f99e3b768ea4,IT support
+indeed,Sr. Help Desk Support Analyst (MSP) - Lvl 2,D2 Integrated Solutions,"Oreland, PA, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=0c1af0d70f78a236,IT support
+indeed,Help Desk Coordinator,HEINEN'S,"Warrensville Heights, OH, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=000585a487b93b5e,IT support
+indeed,Service Desk Specialist III,Brundage Management,"San Antonio, TX, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=e087621fee1d1f46,IT support
+indeed,IT Support Specialist,All Current Electrical Sales,"Houston, TX, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=d35b6bd60d592723,IT support
+indeed,IT Support Specialist,Tabush Group,"New York, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=69e7fe4f98ea1610,IT support
+indeed,IT Support Specialist,Eastland Memorial Hospital,"Eastland, TX, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=1edfaacf2282de17,IT support
+indeed,IT Support Specialist,Enterfusion,"Orlando, FL, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=46e382a55de4a93d,IT support
+indeed,Geek Squad Agent (Retail Store),Best Buy,"New Orleans, LA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=601c8899df586498,IT support
+indeed,Helpdesk Specialist (Atlanta - US Citizen),ITinfra,"Atlanta, GA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=c1d227c1e93f3368,IT support
+indeed,Service Desk Tech II,AXS,"Los Angeles, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=1405e4168cb403f1,IT support
+indeed,Service Desk Tech II,AEG Worldwide,"Los Angeles, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=0ac3c6ca4a044878,IT support
+indeed,IT Specialist (Network Services),US Military Treatment Facilities under DHA,"Fort Leavenworth, KS, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=8e5c1a4159f1e555,IT support
+indeed,"6+yrs Helpdesk Specialist with MCP certification - Washington,DC(Onsite - In Person interview)",Lethyagroupinc,"Washington, DC, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=17ee128c10344f41,IT support
+indeed,IT Systems Engineer - Level III / MSP Support,GlasTechs,"Richmond, VA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=ead4251535c3442e,IT support
+indeed,Rehab Support Tech (North),Community Health Network,"Indianapolis, IN, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=0ddfdcf9de052e25,IT support
+indeed,Technical Support Engineer - US West - Infra,CoreWeave,"San Francisco, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=b71af796326ce3e2,IT support
+indeed,Certified Surgical Technologist/Patient Support Tech (CST/PST) - Maternity Services,Community Health Network,"Indianapolis, IN, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=3b1731a6c1f1f2f4,IT support
+indeed,Motorsports Technical Support Specialist,Pratt Miller,"New Hudson, MI, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=24facfee8254ce63,IT support
+indeed,Technical Service Associate | Aerial Lift & Material Handling Equipment,JLG,"Madison, WI, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=0fccbb4bf23851ec,IT support
+indeed,"Graduate Customer Support Analyst, London, 2027",Acturis Ltd,"London, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=f24d84e34bca4295,IT support
+indeed,Self-employed IT Support Engineer Partner – Basingstoke,Dwell Squared Limited,"Basingstoke, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=d1c0efe4e515bc74,IT support
+indeed,Secondary School IT Technician,Oakford EcoTech Ltd,"Bournemouth, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=a148a3e1aa7aada9,IT support
+indeed,VIDEO EDITING SPEIALIST CapCut INSTRUCTOR [ONLINE INSTRUCTOR],The London College,"Remote, UK",2027-01-02,True,https://uk.indeed.com/viewjob?jk=023a32dfb9374513,IT support
+indeed,IT Support Engineer (MSP),Dasuni Limited,"Hanwell, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=0668e1621c0a8767,IT support
+indeed,IT Analyst,CYIENT GLOBAL LIMITED,"Coventry, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=46109d2b4ea112a6,IT support
+indeed,IT Support Officer,Filmhouse Cinema,"Lagos, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=adbae4f699b40b39,IT support
+indeed,Experienced Chemistry & Biology Teacher,Glybridge Schools,"Sangotedo, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=b59f1cbe53b48ac5,IT support
+indeed,Cost Engineer/Estimator,CLEANPLUS LAUNDRY AND CLEANING SERVICES,"Lagos, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=aa99afb1afd3ed80,IT support
+indeed,"Lead, Project Engineering",Rome Business School Nigeria,"Lagos, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=bb958e9fe69dc756,IT support
+indeed,Multidiscipline Project Engineer,Sigma Consulting Group,"Lagos, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=57f0f4a71c19f6a7,IT support
+indeed,Admission and Sales Advisor,All Talentz,"Lagos, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=91865fe33e2f29e0,IT support
+indeed,Chief Commercial Officer - Afrihood Nigeria,Kreme Aesthetics Services,"Lagos, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=6a43825782947af6,IT support
+indeed,Luxury Editorial Lead,OTISVIP,Nigeria,2027-01-02,False,https://ng.indeed.com/viewjob?jk=8b538fd30a188144,IT support
+indeed,IT & CCTV OFFICER,Asentech service Limited,"KE, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=8686b72bc1fdd28e,IT support
+indeed,Accountant/Internal Auditor,MUSE Boutique Hotel Enugu,"Enugu, EN, Nigeria",2027-01-01,False,https://ng.indeed.com/viewjob?jk=15c06290fbce3c7e,IT support
+indeed,Customer & Support Officer,People Office,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=cfb80046829e881f,IT support
+indeed,Werkstudent (m/w/d) IT-Support & Administration,MEINDENTIST,"Berlin, BE, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=3e6031424ee943e3,IT support
+indeed,Kundenberater/-in - Vollzeit (m/w/d),Digitalagentur1,"Aichach, BY, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=a2df722a16f72a00,IT support
+indeed,Senior Product Manager - Screening & Alerts Platform,N26,"München, BY, Germany",2027-01-01,False,https://de.indeed.com/viewjob?jk=978a993f3ba62930,IT support
+indeed,L1/L2 Desktop Support Engineer,Swift Computers Pty Ltd,"Devonport, TAS, Australia",2027-01-02,False,https://au.indeed.com/viewjob?jk=b17cce110eed7d73,IT support
+indeed,L2 IT Support Engineer,Microhard Services Pvt.Ltd,"KA, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=c10a9c55698df99c,IT support
+indeed,L2 Engineer: Tech Support,QTONET PRIVATE LIMITED,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=4e4fa85540d895b7,IT support
+indeed,Technical Voice Support Executive,Secure Paddle Private Limited,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=798fd476235f8010,IT support
+indeed,System Admin,Cameo Corporate Services Limited,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=6e42e70021be1a62,IT support
+indeed,Network & Infrastructure Support Engineer,Express Infrastructure Pvt Ltd,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=b061a84cd37d6747,IT support
+indeed,System Administrator,Geo Structurals,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=d18f408fdc297f27,IT support
+indeed,System Administrator (IT Infrastructure & Data Management),rays 3d,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=427f26f627abacc8,IT support
+indeed,IT Technical Support Engineer,Hexxa Geo Systems Integrators Pvt Limited,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=b7742345d83d1524,IT support
+indeed,IT Desktop Support Engineer,Fibervelly Pvt. Ltd.,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=078b60d7e71634bc,IT support
+indeed,PKI Engineer cum Technical Support Engineer,Adweb Technology Pvt Ltd,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=e28c3fcae1ec23bf,IT support
+indeed,Linux System Administrator,TravanSoft Solutions,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=81894d3aad174d65,IT support
+indeed,IT Technician,Learn with flymedia,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=a512a76832849f04,IT support
+indeed,IT Technician – Fresher,Flymedia Technology | Ludhiana,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=cb8fdd52424a3768,IT support
+indeed,System & Network Administrator,Monoverse,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=020e555e16fa00a4,IT support
+indeed,IT& Network Hardware Technician,SILENT ENTERPRISES PVT LTD,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=8273192915cd539d,IT support
+indeed,Desktop Support Engineer,Icare,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=800ad086d6955007,IT support
+indeed,System Administrator,SASPO WORLD TECHNOLOGIES,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=7cb40df2a8f5fdb9,IT support
+indeed,Helpdesk Executive,Advait Techserve India Pvt Ltd,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=10e623ded8311795,IT support
+indeed,Embedded Security System Support Specialist,BluOcean Security PTE LTD,"TS, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=51d10fcf226ee58f,IT support
+indeed,Specialist IT Services,Sagility,"KA, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=a79750196e2a609b,IT support
+indeed,Technical Support Executive,Invoay,"UP, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=af39d8a3754b214e,IT support
+indeed,Trading Desk IT Support Engineer – L2 / L2+,Swan Solutions & Services Pvt. Ltd,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=84092775e59518ad,IT support
+indeed,Banqueting Coordinator,The Capital Hotels and Apartments,"Rosebank, GP, South Africa",2027-01-02,False,https://za.indeed.com/viewjob?jk=cfb71fd91bc18172,IT support
+linkedin,"Senior Product Manager, Consumer Payments",Affirm,"Austin, TX, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4475995371,product manager
+linkedin,"Lead Product Manager, Agent Factory",Juniper Square,"Seattle, WA, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4484815240,product manager
+linkedin,Product Manager - LV & MV Switchgear,ERock,"Houston, TX, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4360058918,product manager
+linkedin,"Lead Product Manager, Venmo Deposits & Funds In",Venmo,"Chicago, IL, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4492734604,product manager
+linkedin,Principal Product Manager - NEA,"NextEra Energy, Inc.","Juno Beach, FL, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4499177212,product manager
+linkedin,Sr. Product Manager - Applicant Trust & Fraud Prevention,AppFolio,"Denver, CO, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4501314455,product manager
+linkedin,"Sr. Product Manager Technical, Catalog System Services",Amazon,"Seattle, WA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4500875925,product manager
+linkedin,Senior Product Manager,WireScreen,"New York, NY, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4484760026,product manager
+linkedin,Senior Product Manager (Chronosphere),Palo Alto Networks,"New York, NY, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4466233410,product manager
+linkedin,Product Manager - Data User Experience - BQuant,Bloomberg,"New York, NY, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4385497514,product manager
+indeed,Product Manager,MX,"Lehi, UT, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=9abac1b72354b1b3,product manager
+indeed,Product Manager,Supernova Technology,"Chicago, IL, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=86a6a8c30e5fc20d,product manager
+indeed,Sr. Product Manager Digital Health AI,CVS Health,"GA, USA",2027-01-02,True,https://www.indeed.com/viewjob?jk=becc4dc42353ac40,product manager
+indeed,Product Analyst,Equinox,"New York, NY, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=20061dba13f2739a,product manager
+indeed,VP of Product Management,Sterling Investment Advisors,"Berwyn, PA, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=450ff1c325521ec2,product manager
+indeed,Medical Device Product Manager,Accelmed Partners,"Miami, FL, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=dfe1a236c4950b90,product manager
+indeed,Senior Product Manager - Learning Technology & AI Solutions,CVS Health,"Des Moines, IA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=dc698632fa1d230e,product manager
+indeed,Product Manager,CLERA,"Chicago, IL, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=c48a0d795651cba0,product manager
+indeed,Product Manager,Mitiga Security Inc.,"New York, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=7a07dd67543e6987,product manager
+indeed,Agent Product Manager,CLERA,"San Francisco, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=17e3ebed270ebbd2,product manager
+indeed,Strategic Product Portfolio Manager - Vehicle Technology CO - Loveland,Gillig,"Loveland, CO, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=43af974b03a3feff,product manager
+indeed,"Product Manager, Combustion and HVAC Controls",KiddeFenwal - USA,USA,2027-01-01,False,https://www.indeed.com/viewjob?jk=bee6a4d3576da430,product manager
+indeed,PMO Portfolio Manager,SSE PLC,"Belfast, NIR, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=0261388c3ebf1748,product manager
+indeed,Purchasing Manager,Luckshmee Limited,"Wembley, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=5a86e683db182035,product manager
+indeed,"Principal Engagement Manager, UKGI Public Sector Delivery Team",Amazon Web Services,"London, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=d85b3d4030b7db0e,product manager
+indeed,Customer Onboarding & Success Specialist,AesthetiDocs,"Remote, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=c601a4fbe972a4cf,product manager
+indeed,Warehouse & Retail Assistant,Wingyip (London) Ltd,"London, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=8e60bb64b3ef3fdf,product manager
+indeed,Marketing Manager,Oxford University Press,"Oxford, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=fdaf6a11ca693191,product manager
+indeed,Engineering Manager - Data,The Very Group,"Liverpool, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=84b7ef9198d73c5c,product manager
+indeed,Editorial Assistant,Oxford University Press,"Oxford, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=599ada220a7d9aaa,product manager
+indeed,STPD - FTC - HR Change Management Partner - Vice President,Sumitomo Group,"London, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=9f4517b46fbd446e,product manager
+indeed,Argos Shift Manager,Sainsbury’s,"Belfast, NIR, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=55a6b76871e7f7e4,product manager
+indeed,Lead Manager - New Oscott Extra,Tesco,"Sutton Coldfield, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=c2d25a200c4f0105,product manager
+indeed,Deputy Manager,Otter Garden Centres - Paignton,"Bishopsteignton, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=0106c89e93ada6d6,product manager
+indeed,Sales Advisor,The White Company,"Morpeth, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=973b7a27744e6313,product manager
+indeed,Group Head of Operations,Elmbridge Supplies Co UK Ltd.,"Gloucester, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=e1f23292b7a946f7,product manager
+indeed,Customer Onboarding Specialist,BORDERLESS,"London, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=e0d25a9166d67e5c,product manager
+indeed,Supermarket Manager,First step convenience stores Ltd,"Motherwell, SCT, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=2e3e83b7c755d248,product manager
+indeed,Customer Service Supervisor - Office Based,John George,"Reading, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=e3c5c00fec886b2d,product manager
+indeed,Office Based Internal Sales,John George,"Tilehurst, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=92fec1769210db9e,product manager
+indeed,Technical Solutions Manager - EMEA,CoreWeave Europe,"London, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=f0f6b603dcb1c554,product manager
+indeed,Shift Manager,Greggs,"Gateshead, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=6c6e3c7ee652f1fb,product manager
+indeed,Business Development Manager,Winsome Glam Ltd,"Bangor, WLS, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=fe7fbc8847dc69ad,product manager
+indeed,Team Member (Stock),NEXT,"Chelmsford, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=4f3dad374a89c4bc,product manager
+indeed,Customer and Trading Manager – Nightshift,Sainsbury’s,"Sheffield, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=bc4c874b1d101d43,product manager
+indeed,Airside - InMotion Sales Assistant,WHSmith,"Luton, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=01e0dfc0ae984708,product manager
+indeed,HUMAN RESOURCES MANAGER,Uncle Stan's Foods,"Lagos, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=7f7becf17d6d39b8,product manager
+indeed,Technical Product Manager,Sigma Consulting Group,"Lagos, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=8a31bd2ed489c1c9,product manager
+indeed,Channel Sales Manager,,"Ibadan, OY, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=8f1d5c6c7b277397,product manager
+indeed,SALES STAFF,Made In Heaven Events,"Enugu, EN, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=8caa329a532b100c,product manager
+indeed,OPERATIONS MANAGER,Fitfuel,"Lagos, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=aabbe2289264e4ae,product manager
+indeed,"Manager, Projects",,"Lagos, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=697a182174d0234e,product manager
+indeed,Talent Manager,House Of Ihunanya,"Lagos, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=e47e21a1c6116847,product manager
+indeed,"Lead, Project Controls",Centre for Applied Machine Learning and Data Science (CAMLDS),"Lagos, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=a00f54fcb7ff6b2a,product manager
+indeed,Digital Solutions Specialist / Technical Sales Executive,Activate Notifications,Nigeria,2027-01-02,False,https://ng.indeed.com/viewjob?jk=4d145e33950564e1,product manager
+indeed,Product Manager,Agility Elektrotekniks Pvt Ltd,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=58666913e7f74660,product manager
+indeed,Marketing Manager,For Chemical Manufacturing,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=66f941fc877d574d,product manager
+indeed,PRODUCT MANAGER L2,Wipro,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=d118b167d70f14fc,product manager
+indeed,B2B Sales/ Business Development Manager,Gemba HR Academy of People Practice,"WB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=8ab834c89b7e9033,product manager
+indeed,Business Development Manager (CFD / Manufacturing),TEFUGEN TECHNOLOGIES PRIVATE LIMITED,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=de478593d6eb354e,product manager
+indeed,New Product Development,TEFUGEN TECHNOLOGIES PRIVATE LIMITED,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=e0d5871860703c51,product manager
+indeed,Business Development Manager (BDM),Zermii Pvt Ltd,"WB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=eb26f38df519cc42,product manager
+indeed,Online distribution management,DBA pvt ltd,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=a1d2899f975807ac,product manager
+indeed,Associate Area Business Manager - Agency - Business Partner,Hdfc Life Ltd,"RJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=948af20ebdda0d87,product manager
+indeed,Relationship Manager,Anand Rathi Share & Stock brokers Ltd,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=237d19dac9adc3d0,product manager
+indeed,E-Commerce Manager,Innoqlife Pvt Ltd (SOHII Kids),"DL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=c57eaf7024fd4050,product manager
+indeed,Senior Product Manager,Express Tradecom Private Limited,"CT, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=011750ac60e38c1f,product manager
+indeed,E-Commerce Manager,Earth's Soul Ayurveda Pvt. Ltd.,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=3d3109455f261bfa,product manager
+indeed,Key Accounts Manager – Institutional & Corporate Sales,Team HR,"TS, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=23183d8cda114abf,product manager
+indeed,Manager Sales (ELV),Score Information Technology Limited,"DL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=e27c741505918268,product manager
+indeed,Sales Manager,Raghav Woollen Mills,"HR, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=beeafd103bc1b105,product manager
+indeed,"Senior Product Manager, ROW UPB SupplyChain",Amazon.com,"KA, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=040697f27ed2f88e,product manager
+indeed,Sales Manager,Contendre Solar Pvt. Limited,"TS, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=797a7bc7342392bf,product manager
+indeed,Sales Manager,Marriott International,"DL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=bfd8d358987222fb,product manager
+indeed,International Marketing Manager,Datrax Services Pvt Ltd,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=79c410809d625fc5,product manager
+indeed,Communications Manager (Branding and Merchandising),Frontier Agrotech Pvt. Ltd.,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=89ac7f92660060c7,product manager
+indeed,Asst. Manager Sales - Rubber Chemicals,Ceyenar,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=12500e951133603a,product manager
+indeed,Virtual Relationship Manager,The S-Squad,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=b7fab58951e4a91a,product manager
+indeed,Branch Manager| Vizianagaram,CSB BANK LTD,"AP, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=fc1bd0b5bcd8a3ef,product manager
+indeed,Key Account Manager-Government Business_TASC-Government Business_0434__1028603,Kotak Securities Ltd,"GJ, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=6e47e0eddeb50494,product manager
+indeed,Sales Representative & After-Sales Manager,Easy Golf SA (PTY) Ltd,"Johannesburg, GP, South Africa",2027-01-02,False,https://za.indeed.com/viewjob?jk=0b5ce64009350a80,product manager
+indeed,Barista,The Capital Hotels and Apartments,"Rosebank, GP, South Africa",2027-01-02,False,https://za.indeed.com/viewjob?jk=b1fa058cf004c2e9,product manager
+indeed,Commis Chef,The Capital Hotels and Apartments,"Johannesburg, GP, South Africa",2027-01-02,False,https://za.indeed.com/viewjob?jk=f6d20b30027e1c44,product manager
+indeed,Senior Sous Chef,The Capital Hotels and Apartments,"Rosebank, GP, South Africa",2027-01-02,False,https://za.indeed.com/viewjob?jk=3955b1c839cde46e,product manager
+indeed,Commis Chef (Pastry),The Capital Hotels and Apartments,"Rosebank, GP, South Africa",2027-01-02,False,https://za.indeed.com/viewjob?jk=3a7a1fa7c0322506,product manager
+indeed,Sous Chef,The Capital Hotels and Apartments,"Melrose, GP, South Africa",2027-01-02,False,https://za.indeed.com/viewjob?jk=0898667583baf7d8,product manager
+indeed,Barman,The Capital Hotels and Apartments,"Melrose, GP, South Africa",2027-01-02,False,https://za.indeed.com/viewjob?jk=55f32c7b697e5308,product manager
+indeed,Digital Campaign Manager,Developer Hut,"Durban, ZN, South Africa",2027-01-01,False,https://za.indeed.com/viewjob?jk=a8c6e6a201b94ee7,product manager
+indeed,AI Business Solutions and Security Finance Manager,Microsoft,"Johannesburg, GP, South Africa",2027-01-01,False,https://za.indeed.com/viewjob?jk=e0c2961812fcdb78,product manager
+indeed,QA Engineer,CLERA,"San Francisco, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=11342dd5b7f1cd91,QA tester
+indeed,"Senior Software Engineer, Red Team Chaos Engineering",Microsoft,"Redmond, WA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=f8324cc813dba763,QA tester
+indeed,Sr. QA Tester,Ariantech Solutions Pvt Ltd,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=11fb1d3d2b7fb02d,QA tester
+indeed,Quality Analyst,BR Softech,"RJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=6684727d7c877990,QA tester
+indeed,QA Intern,DGkul Academy,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=566204dd9ab431ce,QA tester
+indeed,Software Engineer III-Digital Accessibility Tester,JPMorganChase,"MH, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=0d7d5527211a43ff,QA tester
+linkedin,Jr Graphic Designer,Bass Pro Shops,"Springfield, MO, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4501518958,graphic designer
+linkedin,Graphic Designer,MGIC,"Milwaukee, WI, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4474838904,graphic designer
+linkedin,Graphic Designer,Bass Pro Shops,"Springfield, MO, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4501529661,graphic designer
+linkedin,Graphic Designer,FC Cincinnati,"Cincinnati, OH, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4491949678,graphic designer
+linkedin,Graphic Designer,"Buckeye Corrugated, Inc. (BCI)","Houston, TX, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4501392571,graphic designer
+linkedin,Graphic Designer,Texas Children's Hospital,"Houston, TX, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4492428576,graphic designer
+linkedin,Insomniac - Multimedia Designer,Live Nation Entertainment,"Calabasas, CA, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4466576306,graphic designer
+linkedin,Sr. Graphic Designer,Esri,"Redlands, CA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4492205328,graphic designer
+linkedin,Graphic Designer - Tempe,Mint Cannabis,"Tempe, AZ, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4506783811,graphic designer
+linkedin,Graphic Designer - In House,"Bradley Caldwell, Inc","Hazleton, PA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4507932494,graphic designer
+indeed,"Jr Designer, TEMP to PERM",Simon & Schuster,"New York, NY, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=db3d655febeb12aa,graphic designer
+indeed,Graphic Designer,IJ Creative Solutions,"Jamaica, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=c994d3927bd895c4,graphic designer
+indeed,Senior Luxury Brand Designer & Art Director,ZENT,"Remote, USA",2027-01-01,True,https://www.indeed.com/viewjob?jk=51662addf976f059,graphic designer
+indeed,Senior Creative Designer & Multimedia Specialist,Wakabuy,"Wilmington, DE, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=8d7be069b129c77c,graphic designer
+indeed,Vinyl & Sign Specialist,Elmark Sign Company,"West Chester, PA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=14ee5270a0aee038,graphic designer
+indeed,Creative Arts Teacher,Darul Uloom Islamic High School,"Birmingham, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=62c52b93616c8a37,graphic designer
+indeed,Part-Time CorelDRAW Graphic Design Assistant,Dynamic Trophies and Awards,"Brampton, ON, Canada",2027-01-01,False,https://ca.indeed.com/viewjob?jk=2c2b1835b67fa80a,graphic designer
+indeed,Motion & Graphics Designer,Lambo & Lambo,"Lagos, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=27bf85f5b74081a5,graphic designer
+indeed,Marketing Coordinator / Graphic Designer / E-commerce,Feel Good Foods,"Epping, VIC, Australia",2027-01-02,False,https://au.indeed.com/viewjob?jk=e0d530c81ddcf00c,graphic designer
+indeed,Art Director (Publishing),WPP Production,"Melbourne, VIC, Australia",2027-01-02,False,https://au.indeed.com/viewjob?jk=78ce0006d598993b,graphic designer
+indeed,Graphic Designer,DoubleDraft,"Remote, India",2027-01-02,True,https://in.indeed.com/viewjob?jk=952c5a3fb955aff5,graphic designer
+indeed,Sr. Graphic Designer,All India Council for Robotics & Automation (AICRA),"DL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=a6f9117688cb3f1d,graphic designer
+indeed,Graphic Designer (AHMEDABAD) 380015,BHOOMI DESIGN STUDIO,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=e932a823e7673e6e,graphic designer
+indeed,Graphic Designer,Chinmay Finlease Limited,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=845a386c1db0bc4e,graphic designer
+indeed,Graphic Designer,AmrevXAcademy,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=1044196b50a20506,graphic designer
+indeed,Graphics Designer,Maestro Realtek,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=a76127fec53c3800,graphic designer
+indeed,Graphics Designer,Avenir printers private limited,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=871b4fabdfb09cda,graphic designer
+indeed,Graphic Designer,Hype theory,"TS, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=ded77133f61ef008,graphic designer
+indeed,Senior Graphic Designer,thinkpod Digital,"WB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=d245870557112f73,graphic designer
+indeed,Graphic Designer,IDEX,"KA, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=55d06de0ef7ab966,graphic designer
+indeed,Sr. Graphic Designer,IPCS Global,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=4f1409bc325fbf10,graphic designer
+indeed,Art Director,Pomelo Digital India,"HR, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=cd6a4b9696aff607,graphic designer
+indeed,Graphics Designer Cum Video Editor,Vistaar Agri Foods,"MP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=8f45c1f003151982,graphic designer
+indeed,Graphic Designer,ezones power electra pvt ltd,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=ba63d194359a37db,graphic designer
+indeed,Graphic Designer – Creative & Branding,Fintram Global Education Pvt Ltd,"DL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=64e1d7be93b3dbc5,graphic designer
+indeed,Graphic Designer,Sandbox Real Estate Management,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=e4a22af3c4c63210,graphic designer
+indeed,Graphics Designer,Wise Reputation Maker,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=446a90b2655cebcd,graphic designer
+indeed,Graphics Designer @ School,sankalp recreation,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=5e5fd0aab370cdf4,graphic designer
+indeed,Senior Creative Designer,PicklemonkMedia,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=9f052b800ea46b5b,graphic designer
+indeed,UI/UX Designer,Dotmatic,"Remote, India",2027-01-02,True,https://in.indeed.com/viewjob?jk=60ea48d3d58d51b4,graphic designer
+indeed,Graphic Designer,Webzyro,"BR, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=f3724014d48c167e,graphic designer
+indeed,Sr. Graphic Designer,printbranch,"KA, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=1e8941b0ed48dab6,graphic designer
+indeed,Social Media & Creative Content Executive,Irusu Technologies Pvt Ltd,"TS, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=b1449f088f7e6fda,graphic designer
+indeed,Graphic Designer & Video Editor,owlyraBooks,"CT, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=cc794d98acfa37a5,graphic designer
+indeed,Video Editor and Graphic Designer,Kalpvriksha Holidays Pvt Ltd,"RJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=862a97c4f6d74688,graphic designer
+indeed,UI/UX Designer,Swachalit Business Solutions Pvt. Ltd.,"WB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=aa9e48fa2c36bff2,UI UX designer
+indeed,UI/UX Product designer,Rareminds,"KA, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=47be09c5af4f8689,UI UX designer
+indeed,Lead UI/UX Designer,Aethryn,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=372d0b833352f36b,UI UX designer
+indeed,UI/UX Design Intern,UrbanRoof Private Limited,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=49f1d6f8d4ab5ce2,UI UX designer
+indeed,Graphic Designer,WE PROMOTE,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=387052789271c818,UI UX designer
+indeed,Product Designer,LendAPI,"Irvine, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=bc4dbbb95e4eb505,product designer
+indeed,Experienced kitchen sales designer,Kutchenhaus Cheltenham,"Cheltenham, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=747a23ba16f01735,product designer
+indeed,Customer Service Advisor,Charles Bentley & Son Ltd,"Loughborough, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=2034092a753c9834,product designer
+indeed,Customer Service Team Leader (Maternity Cover - Fixed-Term),Charles Bentley & Son Ltd,"Loughborough, ENG, UK",2027-01-01,False,https://uk.indeed.com/viewjob?jk=3ff5e04388e8c85b,product designer
+indeed,Casual Bridal Sales Consultant,IDEALE AUSTRALIA PTY LTD,"Leichhardt, NSW, Australia",2027-01-02,False,https://au.indeed.com/viewjob?jk=bfe53c72b92f8e22,product designer
+indeed,Creative Designer,Jalandhar Spun Pipe Co,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=0f18a615f22019b3,product designer
+indeed,Mechanical Design Engineer,SUNROOOF,"DL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=2f8f208c7b87b762,product designer
+indeed,Tool Room NPD Engineer – Injection Moulding,Dream Homes,"RJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=9735ddcf356ace5a,product designer
+indeed,junior--Graphic & 3D Product Designer – Pharma Preference,grecian pvrt ltd,"DL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=e9d0c3d6cffa6c66,product designer
+indeed,Fashion Designer,T2B APPAREL PRIVATE LIMITED,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=e0c25589a6e918ba,product designer
+indeed,Interior Designer,Atlas Kitchen and interiors,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=5d99bacd6b8c1d25,product designer
+indeed,3D Designer,Facadewala,"DL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=ae5164b2a632366e,product designer
+indeed,Senior Fashion Designer,SARK PROJECTS INDIA PVT LTD,"TS, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=2cdf9ff2561eadf6,product designer
+indeed,PCB Designer,Skoegle IOT Innovations Pvt ltd,"KA, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=b9f684247fe24d59,product designer
+indeed,Interior Design Sales,Orelli Bombay,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=c840a341b8249d1e,product designer
+indeed,Photo & Video Editor (Instagram Reels),The Baker Smith,"CH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=28281cd73a2bc068,product designer
+indeed,AutoCAD Designer,Sri Bright In Modulars,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=a9b59571754d3b07,product designer
+indeed,Graphic Designer & Video Editor,Flymedia IT Technology Ludhiana,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=fe51b9f9d6a1e0cb,product designer
+indeed,Fashion Designer,Teekey The Bridal Heritage,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=8aaa72102abb159e,product designer
+indeed,AutoCAD Designer,Glowz lighting design,"WB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=6cd08ede8486e796,product designer
+indeed,Head of Design and Technology,Serideo AI,"DL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=c1aa014351904d83,product designer
+indeed,"Personal Videographer & Short-Form Video Editor (Miami, Housing Included)",Brickell Capital Group,"Miami, FL, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=7985d9e590d9b8e5,video editor
+indeed,Videographer / Photographer,C5 Skills Academy,"Cape Girardeau, MO, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=6e71c29a54235304,video editor
+indeed,Content Marketing Specialist,Essex Property Trust,"Irvine, CA, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=4071e29ea7c923a4,video editor
+indeed,Short Form Video Editor,The Paris Social,"Los Angeles, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=0702a663c9b278b5,video editor
+indeed,Video Editor,MOBILE MECHANIC,"Tulsa, OK, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=3d76eca6a233601e,video editor
+indeed,Media Production Crew Member - Video Editing & Marketing,JFerreras Media,"Providence, RI, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=c34b7974fc12d679,video editor
+indeed,Social Media Videographer & Editor,Lettuce Digital,"Van Buren, MI, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=5874da2e69300358,video editor
+indeed,Video Production Assistant,Soundsight Productions,"New York, NY, USA",2027-01-01,True,https://www.indeed.com/viewjob?jk=376fac278ae9b806,video editor
+indeed,VIDEO EDITOR - YOUTUBE AND SHORT-FORM VIDEO,Funmilayo Adeeye,Nigeria,2027-01-01,False,https://ng.indeed.com/viewjob?jk=2431f19292ca1371,video editor
+indeed,Casual Videographer – Events Content (Shoot Only),Chandeliers To Die For,"Canterbury, NSW, Australia",2027-01-02,False,https://au.indeed.com/viewjob?jk=b2f9a890301f4fcb,video editor
+indeed,Part-Time Video Editor,Easysportspass Solutions LLP,"RJ, India",2027-01-02,True,https://in.indeed.com/viewjob?jk=1905996ecea2052d,video editor
+indeed,Videographer/Editor,Lord Of The Drink Guwahati,"GA, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=a462d2b20e787ad7,video editor
+indeed,Video Editor,Astrinova52 Expriences LLP,"Remote, India",2027-01-02,True,https://in.indeed.com/viewjob?jk=b3848728365dfc7d,video editor
+indeed,Video Editor (Freelance),Bee Online Communication Pvt Ltd,"Remote, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=4b86a1c73a00060a,video editor
+indeed,Video Editor,Quantum Veda,"Remote, India",2027-01-02,True,https://in.indeed.com/viewjob?jk=e5dc5eb3b3d8193a,video editor
+indeed,Video Editor,Natural Herbs and Formulations Pvt Ltd.,"UL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=ee897fcc2d45e783,video editor
+indeed,Video Editor Intern,Shankar Pathippagam,"Remote, India",2027-01-02,True,https://in.indeed.com/viewjob?jk=fffdf44521d893d1,video editor
+indeed,Video Editor,Your Media Lab,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=93ac44baaa5c2f29,video editor
+indeed,Social Media Creative Designer & Video Editor,JusFres,"TN, India",2027-01-02,True,https://in.indeed.com/viewjob?jk=004561bd698e3d44,video editor
+indeed,Video Editor,Monoskin,"MP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=de27c942f1c4d6f4,video editor
+indeed,Video Editor,Edure Learning,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=e9d702487cc50ef3,video editor
+indeed,Video Editor,Gruha builders pvt ltd,"KA, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=f746b33344809001,video editor
+indeed,Video Editor,KBG GROUP,"MP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=0e6c6b5a4ec9fb4d,video editor
+indeed,Videographer & Editor,These guys,"CH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=346780e827945e62,video editor
+indeed,Video Editor (AI Skills),Crazy Pencilz Studio,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=914cb8dbbf4aae72,video editor
+indeed,Video Editor cum Camera Person,Media Designs,"DL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=36c3f64526618823,video editor
+indeed,Video Editor,Seven Magpie Productions,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=66014a763e25443a,video editor
+indeed,Video Editor,owlyraBooks,"CT, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=aa77011e33220902,video editor
+indeed,Video Editor,Namastetu technologies,"MP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=2186f2bde9781b34,video editor
+indeed,AI VIDEO EDITOR (REMOTE),4PM NEWS NETWORKS PRIVATE LIMITED,"Remote, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=f664522acd279c67,video editor
+indeed,Video Editor,Kalka fx creation,"DL, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=c6f9e2e9219cde53,video editor
+indeed,Video Editor,ProPulse Media,"Remote, India",2027-01-01,True,https://in.indeed.com/viewjob?jk=a321d08d248d09e3,video editor
+indeed,Retoucher - WPP Production Melbourne,WPP Production,"Melbourne, VIC, Australia",2027-01-02,False,https://au.indeed.com/viewjob?jk=f9f825eed80c43f4,motion designer
+indeed,MOTION GRAPHICS DESIGNER (0-1 Year),Crazy Pencilz Studio,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=32a01f0527764645,motion designer
+indeed,3D Motion Graphic Designer,MVP Consults Private Limited,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=94575bca7e562873,motion designer
+indeed,Graphic Designer & Video Editor,Excel India IMF Private Limited,"OR, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=3810f10eb5e197cd,motion designer
+indeed,Graphic Designer & Video Editor,BASU CLASSES,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=834aa55468331790,motion designer
+indeed,Graphic Designer & Video Editor,Cams Infotech Private Limited,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=e797cbc09589334a,motion designer
+indeed,Video Editor & Graphics Designer,Anaxistech,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=7d1bcc31b508fb88,motion designer
+indeed,Graphic Designer and video editor,Udyog Suvidha Kendra,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=3e3b64881dd1006f,motion designer
+indeed,Graphic Designer,VIVAANTA FASHION,"GJ, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=94ecf46a7aa535aa,motion designer
+indeed,Graphic Designer & Video Editing Faculty,G-TEC EDUCATION Nalanchira Trivandrum,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=8f3d95a473c4a56d,motion designer
+indeed,Graphics Designer,Thrive Marketings,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=fddf4931d3025f95,motion designer
+indeed,Graphic Designer,Diamant Phoenix International Pvt.ltd,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=b308c992ff951d7c,motion designer
+indeed,Social Media Content Creator & Videographer (Architecture & Interior Design),Casabell Designs,"TS, India",2027-01-01,False,https://in.indeed.com/viewjob?jk=4d482f7e16a2f77e,motion designer
+indeed,Social Media Content Strategist - Music & Entertainment,Royal Bias,"Remote, USA",2027-01-02,True,https://www.indeed.com/viewjob?jk=7a8e6493a2d9bc63,content creator
+indeed,"Discipline & Self-Improvement Video Creator (Remote, Paid by Views)",prayerlives,"Remote, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=7986a7d733b41ecf,content creator
+indeed,Social Media Strategist & Content Creator,Xeba Botanica,"Los Angeles, CA, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=d136a55cbc2e1e14,content creator
+indeed,Marketing Manager,Margaritaville Resort Orange Beach,"Orange Beach, AL, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=fea84069769b03ff,content creator
+indeed,Social Media Manager / Executive Assistant,Rock N Roll Tequila,"Delray Beach, FL, USA",2027-01-02,False,https://www.indeed.com/viewjob?jk=6f510aa99ba5581e,content creator
+indeed,Video Content Creator,The Unify Real Estate Team,"Cranford, NJ, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=bd4ab331c4b88736,content creator
+indeed,"Faith & Family Video Creator: Parents Welcome (Remote, Paid by Views)",prayerlives,"Remote, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=966c0b5a3576f2a9,content creator
+indeed,Social Media Content Creator,The Paris Social,"CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=5d3088fe5f1a9c82,content creator
+indeed,Content Creator - Skincare,Deenyia LLC,"Frisco, TX, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=5e95a4e17fc7844b,content creator
+indeed,Content Creator (Freelance),Bowery Barber Co.,"San Diego, CA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=f03d06d54177aa80,content creator
+indeed,Creative Content Lead (Photography & Videography),Crescent City LEDs,"Hammond, LA, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=7c20b31006a5b062,content creator
+indeed,Social Media Manager -- Asian Markets,After Hour Records,"Remote, USA",2027-01-01,True,https://www.indeed.com/viewjob?jk=f8822db18c9a10f6,content creator
+indeed,Senior Performance Creative Strategist,CLERA,"New York, NY, USA",2027-01-01,False,https://www.indeed.com/viewjob?jk=d3bdcf7f81183c81,content creator
+indeed,Content Creator,DR MOTORS,"Thurmaston, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=f3a79f24ca757c02,content creator
+indeed,Cameraman/woman,YouTube Content Creator,"Sheffield, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=e5d920d10b0541e1,content creator
+indeed,Digital Content Creator - Automotive,Walsall Wood Tyre & Service Ltd,"Walsall, ENG, UK",2027-01-02,False,https://uk.indeed.com/viewjob?jk=49c602fd36201634,content creator
+indeed,"Digital Marketing, E-Commerce & Sales Manager | Brand Ambassador",CaMart The Tech Store Inc,"St. Catharines, ON, Canada",2027-01-02,False,https://ca.indeed.com/viewjob?jk=c30fe4bbf8518cd5,content creator
+indeed,Brand Experience and Communications Executive,Treetop Consulting Ltd,"Lekki, LA, Nigeria",2027-01-02,False,https://ng.indeed.com/viewjob?jk=300d618a4ee35586,content creator
+indeed,TikTok Shop & Influencer Marketing Manager (m/w/d) – Vertrieb und Markenkooperationen,Noblesso UG,"Home Office, Germany",2027-01-01,True,https://de.indeed.com/viewjob?jk=0b746e0c869fa296,content creator
+indeed,Content Creator,ARB ACCESSORIES PVT LTD,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=1fbcf6f983d72a33,content creator
+indeed,Content Creator,ELC International,"Remote, India",2027-01-02,True,https://in.indeed.com/viewjob?jk=85e6b76144f82c4d,content creator
+indeed,Social Media Content Creator,BKS Textiles Pvt Ltd.,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=d10b88d2b7ef72a6,content creator
+indeed,Graphic Designer & Social Media Content Creator,Vidharbh InvoClean,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=1ca1942b0a703538,content creator
+indeed,Social Media Manager,Bizkro,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=3b011d2808b85f6c,content creator
+indeed,Social Media Handler,PRAANA jewels,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=c5a3239551e76f28,content creator
+indeed,Social Media Content Creator,linguoprep,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=19ee07e6b12b8870,content creator
+indeed,AI Video Creator,FARLEX PHARMACEUTICALS PVT LTD,"HR, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=08700afa56b769ce,content creator
+indeed,Google Ads Executive,Solebs,"HR, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=22278258318387ff,content creator
+indeed,Social Media Manager & Content Creator,The Baker Smith,"CH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=275e18e750b1d67d,content creator
+indeed,Creative Strategist,Unstoppable Solutions LLP,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=5b4c4fef81d0af50,content creator
+indeed,Social Media Manager,E Shiksha Hub,"HR, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=27eee963acf898e0,content creator
+indeed,Creative Strategist - Content & Performance Marketing | Fight The Sunrise,FTS Fitness,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=7887b3c4fbd394aa,content creator
+indeed,Manager Content Creator & Social Media,IM Diagnostics,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=80ffb8f71fb47146,content creator
+indeed,Social Media Manager,Aman Advertisers,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=3eb6c5f1f9780725,content creator
+indeed,Senior Social Media Manager,The Professional Hair Salon and Spa (India) Pvt. Ltd.,"DL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=e5d4788ba75c4e4a,content creator
+indeed,Digital Marketing & Content Creator,Know your ability,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=0a3a7f83647dc81f,content creator
+indeed,Model,TechGropse Pvt Ltd,"UP, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=472b641bd87e4e99,content creator
+indeed,Community Manager (Gourmet Industry),CHENAB IMPEX PVT. LTD.,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=734768cd8a743da5,content creator
+indeed,Digital Marketing & Influencer Marketing Specialist,KG PATH (by) KG Group,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=df2da33d83d1b6c4,content creator
+linkedin,Senior Copywriter (DTC Pharma Experience Preferred),EVERSANA INTOUCH,"Chicago, IL, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4475710135,copywriter
+linkedin,Senior Copywriter,Workhuman,"Framingham, MA, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4501503588,copywriter
+linkedin,Copywriter,AREA 23,"New York, NY, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4475496879,copywriter
+linkedin,"Senior, Copywriter",Petco,"San Diego, CA, USA",2027-01-02,False,https://www.linkedin.com/jobs/view/4392097546,copywriter
+linkedin,Copywriter - Remote,Superworq,USA,2027-01-02,True,https://www.linkedin.com/jobs/view/4507141421,copywriter
+linkedin,"Bilingual Copywriter, Paid Social",Kikoff,"San Francisco, CA, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4501068381,copywriter
+linkedin,Copywriter | Housing,EliseAI,"New York, NY, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4507944523,copywriter
+linkedin,SR Creative Copywriter WFH,HCA Healthcare,"Nashville, TN, USA",2027-01-01,True,https://www.linkedin.com/jobs/view/4501056792,copywriter
+linkedin,Senior Copywriter,Tier One Partners,"Chicago, IL, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4507937014,copywriter
+linkedin,Copywriter,Zipie,"Lexington, KY, USA",2027-01-01,False,https://www.linkedin.com/jobs/view/4506016298,copywriter
+indeed,Writer,Science Quality Beauty,"UM, USA",2027-01-02,True,https://www.indeed.com/viewjob?jk=f9ff23e9786e5275,copywriter
+indeed,Content Writer and Brand Strategist (Tamil),ContentKadhai.com,"Remote, India",2027-01-02,True,https://in.indeed.com/viewjob?jk=963cc4318ee281c3,copywriter
+indeed,Content Writer,Flymedia IT Technology Ludhiana,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=37eb300afba13c0f,copywriter
+indeed,Blog Content Writer,Learn with flymedia,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=0f8dd8a771b21b43,copywriter
+indeed,Screenplay Writer - Ads,Kalaiworks,"TN, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=4f58888f0bb3e6ef,copywriter
+indeed,AI Content & Social Media Executive,The Wise Blend,"MH, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=8780b2c993435293,copywriter
+indeed,Creative Planning Executive,Peraka Media,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=dbdca01507f21732,copywriter
+indeed,Content Writer,Flymedia Technology | Ludhiana,"PB, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=5c82a282fcd613e3,copywriter
+indeed,Content Writer,Edfuture Powered By Gokulam,"KL, India",2027-01-02,False,https://in.indeed.com/viewjob?jk=e39e7e922a1b3bad,copywriter
+himalayas,Entry Level AI Engineer,Red Hawk Technologies,United States,2027-01-02,True,https://himalayas.app/companies/red-hawk-technologies/jobs/entry-level-ai-engineer?utm_source=api,software engineer
+himalayas,(USA) Principal Software Engineer - Tech,Walmart - Internal,United States,2027-01-02,True,https://himalayas.app/companies/walmart-com/jobs/usa-principal-software-engineer-tech?utm_source=api,software engineer
+himalayas,"QA Analyst, Origination",Greenbox Capital,"Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela",2027-01-02,True,https://himalayas.app/companies/greenbox-capital/jobs/qa-analyst-origination?utm_source=api,software engineer
+himalayas,AI/ML Engineer,Triunity Software Inc.,United States,2027-01-02,True,https://himalayas.app/companies/triunity-software-inc/jobs/ai-ml-engineer?utm_source=api,software engineer
+himalayas,PHP Engineer (all genders),Kaufland e-commerce,Germany,2027-01-02,True,https://himalayas.app/companies/kaufland-e-commerce/jobs/php-engineer-all-genders?utm_source=api,software engineer
+himalayas,Customer Engineer (Greek speaking),Open,Greece,2027-01-02,True,https://himalayas.app/companies/open-cx/jobs/customer-engineer-greek-speaking?utm_source=api,software engineer
+himalayas,Lead Software Developer,Numerix,India,2027-01-02,True,https://himalayas.app/companies/numerix/jobs/lead-software-developer?utm_source=api,software engineer
+himalayas,Staff Firmware Engineer,DOOR,United States,2027-01-02,True,https://himalayas.app/companies/door/jobs/staff-firmware-engineer-8559448807?utm_source=api,software engineer
+himalayas,"Senior Technical Sales Lead, Life Sciences",Clera,United States,2027-01-02,True,https://himalayas.app/companies/clera/jobs/senior-technical-sales-lead-life-sciences-4388126859?utm_source=api,software engineer
+himalayas,Senior Software Engineer (Conductor),PocketHealth,Canada,2027-01-02,True,https://himalayas.app/companies/pockethealth/jobs/senior-software-engineer-conductor?utm_source=api,software engineer
+himalayas,Work-from-Home Software Tester,Global App Testing,United States,2027-01-02,True,https://himalayas.app/companies/global-app-testing/jobs/work-from-home-software-tester?utm_source=api,software engineer
+himalayas,"Member of Technical Staff, Product Engineering",Wintermeyer Ventures,United States,2027-01-02,True,https://himalayas.app/companies/wintermeyer-ventures/jobs/member-of-technical-staff-product-engineering?utm_source=api,software engineer
+himalayas,Flight Software Systems Engineer,MORI Associates,United States,2027-01-02,True,https://himalayas.app/companies/mori-associates/jobs/flight-software-systems-engineer?utm_source=api,software engineer
+himalayas,Product Quality Engineer (AI-Era Testing),Vidispine,"Germany, Malaysia, Portugal",2027-01-02,True,https://himalayas.app/companies/vidispine/jobs/product-quality-engineer-ai-era-testing?utm_source=api,software engineer
+himalayas,Prompt Engineering / Mentor for Vibe Coding Implementation (Part-Time),Langate,Ukraine,2027-01-02,True,https://himalayas.app/companies/langate/jobs/prompt-engineering-mentor-for-vibe-coding-implementation-part-time?utm_source=api,software engineer
+himalayas,Founding Product Engineer,Wintermeyer Ventures,United States,2027-01-01,True,https://himalayas.app/companies/wintermeyer-ventures/jobs/founding-product-engineer?utm_source=api,software engineer
+himalayas,"Senior Android Engineer — Kotlin/Jetpack Compose | Social, Messaging & Video",Travoom,United States,2027-01-01,True,https://himalayas.app/companies/travoom/jobs/senior-android-engineer-kotlin-jetpack-compose-social-messaging-video-5756279958?utm_source=api,software developer
+himalayas,SIS Software Engineer,South College,United States,2027-01-01,True,https://himalayas.app/companies/south-college/jobs/sis-software-engineer?utm_source=api,software developer
+himalayas,Full-Stack Software Engineer Intern,Avary.ai,United States,2027-01-01,True,https://himalayas.app/companies/avary-ai/jobs/full-stack-software-engineer-intern?utm_source=api,software developer
+himalayas,E-EFMP Development Lead / Scrum Master,DecisionPoint Corporation,United States,2027-01-01,True,https://himalayas.app/companies/decisionpoint-corporation/jobs/e-efmp-development-lead-scrum-master?utm_source=api,software developer
+himalayas,Workday Software Engineer,Aurora Healthcare,United States,2027-01-01,True,https://himalayas.app/companies/aurora-healthcare/jobs/workday-software-engineer?utm_source=api,software developer
+himalayas,Senior Java Backend Engineer | Remote,Grupo Data,Portugal,2027-01-01,True,https://himalayas.app/companies/grupo-data/jobs/senior-java-backend-engineer-remote?utm_source=api,software developer
+himalayas,Website Developer,Mira Staffing,Philippines,2027-01-01,True,https://himalayas.app/companies/mira-staffing/jobs/website-developer?utm_source=api,frontend developer
+himalayas,Design Engineer (React & TypeScript) - México Only,DaCodes,Mexico,2027-01-01,True,https://himalayas.app/companies/dacodes/jobs/design-engineer-react-typescript-mexico-only?utm_source=api,frontend developer
+himalayas,UI/UX Designer (Part-Time Contractor),CloudCure,Canada,2027-01-01,True,https://himalayas.app/companies/cloudcure/jobs/ui-ux-designer-part-time-contractor?utm_source=api,frontend developer
+himalayas,Technical Lead,Bjak,Hong Kong,2027-01-01,True,https://himalayas.app/companies/bjak/jobs/technical-lead-174107274?utm_source=api,frontend developer
+himalayas,Senior Mobile Engineer (Flutter / React Native),Space Dinosaurs,Spain,2027-01-02,True,https://himalayas.app/companies/space-dinosaurs/jobs/senior-mobile-engineer-flutter-react-native?utm_source=api,mobile developer
+himalayas,Deal Desk Manager - Hybrid,Palo Alto Networks,Brazil,2027-01-02,True,https://himalayas.app/companies/palo-alto-networks/jobs/deal-desk-manager-hybrid?utm_source=api,data analyst
+himalayas,Supplemental Health Claim Analyst,Mutual Of Omaha,United States,2027-01-02,True,https://himalayas.app/companies/mutual-of-omaha/jobs/supplemental-health-claim-analyst?utm_source=api,data analyst
+himalayas,"Market Research Analyst, Custom Insights & Strategy",Collage Group,United States,2027-01-02,True,https://himalayas.app/companies/collage-group/jobs/market-research-analyst-custom-insights-strategy?utm_source=api,data analyst
+himalayas,Project Manager I,Symetra,United States,2027-01-02,True,https://himalayas.app/companies/symetra/jobs/project-manager-i?utm_source=api,data analyst
+himalayas,Business Analyst Intern,Avary.ai,United States,2027-01-02,True,https://himalayas.app/companies/avary-ai/jobs/business-analyst-intern?utm_source=api,data analyst
+himalayas,Data Analyst Intern,Avary.ai,United States,2027-01-01,True,https://himalayas.app/companies/avary-ai/jobs/data-analyst-intern?utm_source=api,data analyst
+himalayas,Pricing Analyst - Commercial Development REMOTE,Labcorp,United States,2027-01-01,True,https://himalayas.app/companies/labcorp/jobs/pricing-analyst-commercial-development-remote?utm_source=api,data analyst
+himalayas,Bootcamp QA LAB (Sólo provincias) - Remoto,NTT DATA,Peru,2027-01-01,True,https://himalayas.app/companies/nttdata/jobs/bootcamp-qa-lab-solo-provincias-remoto?utm_source=api,data analyst
+himalayas,Data Mining Ideation Specialist,MedReview Inc.,United States,2027-01-01,True,https://himalayas.app/companies/medreview-inc/jobs/data-mining-ideation-specialist?utm_source=api,data analyst
+himalayas,C3 Presents - Financial Analyst,Live Nation International,United States,2027-01-01,True,https://himalayas.app/companies/live-nation-international/jobs/c3-presents-financial-analyst?utm_source=api,data analyst
+himalayas,Analyst,"Econ One Research, Inc.",United States,2027-01-01,True,https://himalayas.app/companies/econ-one-research-inc/jobs/analyst?utm_source=api,data analyst
+himalayas,Data Analyst,CCO Certification,United States,2027-01-01,True,https://himalayas.app/companies/cco-certification/jobs/data-analyst?utm_source=api,data analyst
+himalayas,"Technical Product Owner, Enterprise Technology Services and Data",Lincoln Investment,United States,2027-01-01,True,https://himalayas.app/companies/lincoln-investment/jobs/technical-product-owner-enterprise-technology-services-and-data?utm_source=api,data analyst
+himalayas,Technical Eligibility Analyst - LHB,Workday,United States,2027-01-01,True,https://himalayas.app/companies/workday/jobs/technical-eligibility-analyst-lhb?utm_source=api,data analyst
+himalayas,"Senior Operations Analyst (Remote, US)",CenturyLink,United States,2027-01-01,True,https://himalayas.app/companies/centurylink/jobs/senior-operations-analyst-remote-us?utm_source=api,data analyst
+himalayas,HRIS  (Dayforce) Analyst- Remote within eastern/central time zone,OEC,United States,2027-01-01,True,https://himalayas.app/companies/oec/jobs/hris-dayforce-analyst-remote-within-eastern-central-time-zone?utm_source=api,data analyst
+himalayas,Analista de Dados e IA PL,Minha Biblioteca,Brazil,2027-01-01,True,https://himalayas.app/companies/minha-biblioteca/jobs/analista-de-dados-e-ia-pl?utm_source=api,data analyst
+himalayas,Business Intelligence Analyst,onXmaps,United States,2027-01-01,True,https://himalayas.app/companies/onxmaps/jobs/business-intelligence-analyst?utm_source=api,data analyst
+himalayas,Tana Fellowship Program (Technical Roles),Tana,Kenya,2027-01-01,True,https://himalayas.app/companies/tana/jobs/tana-fellowship-program-technical-roles?utm_source=api,data analyst
+himalayas,Tax Data Specialist,OneSource Virtual,United States,2027-01-01,True,https://himalayas.app/companies/onesource-virtual/jobs/tax-data-specialist?utm_source=api,data analyst
+himalayas,Staff Data Scientist (Insurance Risk and Pricing),Porch Group,United States,2027-01-01,True,https://himalayas.app/companies/porch-group/jobs/staff-data-scientist-insurance-risk-and-pricing?utm_source=api,data scientist
+himalayas,Senior DevOps Engineer,"o9 Solutions, Inc.",India,2027-01-02,True,https://himalayas.app/companies/o9-solutions-inc/jobs/senior-devops-engineer?utm_source=api,devops engineer
+himalayas,DevOps Engineer,Allot,Spain,2027-01-01,True,https://himalayas.app/companies/allot/jobs/devops-engineer?utm_source=api,devops engineer
+himalayas,"Principal Consultant, Software Engineering",MojoTech,United States,2027-01-01,True,https://himalayas.app/companies/mojotech/jobs/principal-consultant-software-engineering?utm_source=api,devops engineer
+himalayas,Information Security Analyst Principal,General Dynamics Information Technology,United States,2027-01-02,True,https://himalayas.app/companies/general-dynamics-information-technology/jobs/information-security-analyst-principal?utm_source=api,IT support
+himalayas,Technical Account Manager - Openshift Container Platform,Red Hat,Czechia,2027-01-02,True,https://himalayas.app/companies/red-hat/jobs/technical-account-manager-openshift-container-platform?utm_source=api,IT support
+himalayas,"Sr Analyst - MS Remote Desktop Services (RDS),Remote Desktop Support (IN)",HCLTech,India,2027-01-02,True,https://himalayas.app/companies/hcltech/jobs/sr-analyst-ms-remote-desktop-services-rds-remote-desktop-support-in?utm_source=api,IT support
+himalayas,IT - Service Desk Technician Full Time - Evening Shift Remote,Pipeline Health,United States,2027-01-02,True,https://himalayas.app/companies/pipeline-health/jobs/it-service-desk-technician-full-time-evening-shift-remote?utm_source=api,IT support
+himalayas,Application Support Specialist,LineTen,United Kingdom,2027-01-02,True,https://himalayas.app/companies/lineten/jobs/application-support-specialist?utm_source=api,IT support
+himalayas,Senior Linux Systems Engineer – Infrastructure & Operations,Nationwide IT Services,United States,2027-01-01,True,https://himalayas.app/companies/nationwide-it-services/jobs/senior-linux-systems-engineer-infrastructure-operations?utm_source=api,IT support
+himalayas,Technical Support Specialist,Invicta Software,United States,2027-01-01,True,https://himalayas.app/companies/invicta-software/jobs/technical-support-specialist-88708027?utm_source=api,IT support
+himalayas,Application Support Analyst,MedReview Inc.,United States,2027-01-01,True,https://himalayas.app/companies/medreview-inc/jobs/application-support-analyst?utm_source=api,IT support
+himalayas,"Helpdesk Senior Associate with German (Bucuresti, B, RO)",NTT DATA,Romania,2027-01-01,True,https://himalayas.app/companies/nttdata/jobs/helpdesk-senior-associate-with-german-bucuresti-b-ro?utm_source=api,IT support
+himalayas,Senior Product Marketing Manager,Evidence Based Associates,United States,2027-01-02,True,https://himalayas.app/companies/evidence-based-associates/jobs/senior-product-marketing-manager?utm_source=api,product manager
+himalayas,Brand and Solutions Marketing Manager - Remote EST or CST,Allegion,United States,2027-01-02,True,https://himalayas.app/companies/allegion/jobs/brand-and-solutions-marketing-manager-remote-est-or-cst?utm_source=api,product manager
+himalayas,Product Manager – Core Banking Global,Bold +,"Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",2027-01-02,True,https://himalayas.app/companies/bold-plus/jobs/product-manager-core-banking-global?utm_source=api,product manager
+himalayas,Product Owner – Advisor & Branch Experience (ACE),Lincoln Investment,United States,2027-01-02,True,https://himalayas.app/companies/lincoln-investment/jobs/product-owner-advisor-branch-experience-ace?utm_source=api,product manager
+himalayas,Technical Product Manager - AI Neobank,Bjak,Australia,2027-01-02,True,https://himalayas.app/companies/bjak/jobs/technical-product-manager-ai-neobank-3479672287?utm_source=api,product manager
+himalayas,"Principal Product Manager, Search",Getty Images,United States,2027-01-02,True,https://himalayas.app/companies/getty-images/jobs/principal-product-manager-search?utm_source=api,product manager
+himalayas,Technical Product Manager - AI Investing,Bjak,Japan,2027-01-02,True,https://himalayas.app/companies/bjak/jobs/technical-product-manager-ai-investing-9383123616?utm_source=api,product manager
+himalayas,"Customer Experience Manager (English, Spanish and Portuguese)",GetResponse,Poland,2027-01-02,True,https://himalayas.app/companies/getresponse/jobs/customer-experience-manager-english-spanish-and-portuguese?utm_source=api,product manager
+himalayas,Release Train Engineer,TJX,Canada,2027-01-02,True,https://himalayas.app/companies/tjx/jobs/release-train-engineer?utm_source=api,product manager
+himalayas,Territory Busiess Manager - Denton,Dexcom,United States,2027-01-02,True,https://himalayas.app/companies/dexcom/jobs/territory-busiess-manager-denton?utm_source=api,product manager
+himalayas,Technical Product Manager,Bjak,Hong Kong,2027-01-02,True,https://himalayas.app/companies/bjak/jobs/technical-product-manager-71916511?utm_source=api,product manager
+himalayas,Marketing Operations Specialist,Careerswift,United States,2027-01-02,True,https://himalayas.app/companies/careerswift/jobs/marketing-operations-specialist?utm_source=api,product manager
+himalayas,Salesforce QA/Tester Sr,Stefanini,Honduras,2027-01-02,True,https://himalayas.app/companies/stefanini/jobs/salesforce-qa-tester-sr?utm_source=api,QA tester
+himalayas,QA Tester (Testing),Volga Partners,Philippines,2027-01-01,True,https://himalayas.app/companies/volga-partners/jobs/qa-tester-testing?utm_source=api,QA tester
+himalayas,Remote QA Tester: Active Projects on a Flexible Schedule,Global App Testing,United States,2027-01-01,True,https://himalayas.app/companies/global-app-testing/jobs/remote-qa-tester-active-projects-on-a-flexible-schedule?utm_source=api,QA tester
+himalayas,Senior Product Designer,Super Dispatch,"Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",2027-01-02,True,https://himalayas.app/companies/super-dispatch/jobs/senior-product-designer?utm_source=api,product designer
+himalayas,Working Student in Social Media & Content Creation,FAIRTIQ AG,"Germany, Switzerland",2027-01-02,True,https://himalayas.app/companies/fairtiq-ag/jobs/working-student-in-social-media-content-creation?utm_source=api,content creator
